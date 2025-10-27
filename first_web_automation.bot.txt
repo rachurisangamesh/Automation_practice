@@ -1,0 +1,3990 @@
+{
+  "triggers": [],
+  "nodes": [
+    {
+      "uid": "f4d7f2ea-ba58-41dc-a89f-a151eb786d17",
+      "commandName": "Comment",
+      "packageName": "Comment",
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "comment",
+          "value": {
+            "type": "STRING",
+            "string": "Web Automation: this is the starting of the code "
+          }
+        }
+      ]
+    },
+    {
+      "uid": "f5fca61a-0677-42fd-b0de-1ecbc038bb88",
+      "commandName": "step",
+      "packageName": "Step",
+      "children": [
+        {
+          "uid": "4e15a08a-fd14-4bce-a12a-a920712469c2",
+          "commandName": "runApp",
+          "packageName": "Application",
+          "disabled": true,
+          "attributes": [
+            {
+              "name": "filePath",
+              "value": {
+                "type": "FILE",
+                "string": "file://taskkill.exe"
+              }
+            },
+            {
+              "name": "startInPath",
+              "value": {
+                "type": "STRING",
+                "string": ""
+              }
+            },
+            {
+              "name": "parameters",
+              "value": {
+                "type": "STRING",
+                "string": "/f /im msedge.exe"
+              }
+            }
+          ]
+        }
+      ],
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "title",
+          "value": {
+            "type": "STRING",
+            "string": "kill the applications"
+          }
+        }
+      ]
+    },
+    {
+      "uid": "501b620a-bcf7-42e2-a734-6b7d043c9f8a",
+      "commandName": "step",
+      "packageName": "Step",
+      "children": [
+        {
+          "uid": "1058604a-be5d-48fc-97e5-2260a881bf28",
+          "commandName": "openbrowser",
+          "packageName": "Browser",
+          "disabled": false,
+          "attributes": [
+            {
+              "name": "openOption",
+              "value": {
+                "type": "STRING",
+                "string": "NEW_WIN"
+              }
+            },
+            {
+              "name": "browser",
+              "value": {
+                "type": "STRING",
+                "string": "CHROME"
+              }
+            },
+            {
+              "name": "url",
+              "value": {
+                "type": "STRING",
+                "string": "https://www.facebook.com/"
+              }
+            },
+            {
+              "name": "timeoutValue",
+              "value": {
+                "type": "NUMBER",
+                "number": "5"
+              }
+            },
+            {
+              "name": "version",
+              "value": {
+                "type": "NUMBER",
+                "number": "3810"
+              }
+            }
+          ]
+        },
+        {
+          "uid": "c3e1bdba-9583-4f0c-8f7c-cf81e0f781fc",
+          "commandName": "waitForWindow",
+          "packageName": "Wait",
+          "disabled": false,
+          "attributes": [
+            {
+              "name": "waitType",
+              "value": {
+                "type": "STRING",
+                "string": "OPEN"
+              }
+            },
+            {
+              "name": "window",
+              "value": {
+                "type": "WINDOW",
+                "expression": "$Browser1$"
+              }
+            },
+            {
+              "name": "waitTimeout",
+              "value": {
+                "type": "NUMBER",
+                "number": "10"
+              }
+            },
+            {
+              "name": "isThrowException",
+              "value": {
+                "type": "BOOLEAN",
+                "boolean": false
+              }
+            }
+          ]
+        },
+        {
+          "uid": "c6ca8311-6309-4e04-8ff3-2ff746f700f5",
+          "commandName": "if",
+          "packageName": "If",
+          "children": [
+            {
+              "uid": "a5f6db5a-c861-496d-b432-305ef557db54",
+              "commandName": "maximizeWindow",
+              "packageName": "Window",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "window",
+                  "value": {
+                    "type": "WINDOW",
+                    "expression": "$Browser1$"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "444f3fe3-96ef-4e75-a8e2-f8935136a704",
+              "commandName": "activateWindow",
+              "packageName": "Window",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "window",
+                  "value": {
+                    "type": "WINDOW",
+                    "expression": "$Browser1$"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "a9878f99-e1e1-41f5-b369-2b67257d0931",
+              "commandName": "capture",
+              "packageName": "Recorder",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "uiObject",
+                  "value": {
+                    "type": "UIOBJECT",
+                    "uiObject": {
+                      "blob": "eyJvYmpOb2RlIjp7InVuaXF1ZUlEIjoiM2VjMTA3ZDAtZTg2Mi00YTg0LTkzOTEtNzU2MGY3ZWZiYmUzIiwiaWQiOiIiLCJuYW1lIjoiZW1haWwiLCJ2YWx1ZSI6IiIsImNsYXNzIjoiIiwicGFyZW50IjoiIiwid2luZG93VGl0bGUiOiIiLCJwYXRoIjp7Im9ialBhdGgiOlt7ImluZGV4IjoyfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjotMX0seyJpbmRleCI6MX0seyJpbmRleCI6MX0seyJpbmRleCI6MX0seyJpbmRleCI6M30seyJpbmRleCI6MX0seyJpbmRleCI6MX1dfSwicm9sZSI6NSwiaW5kZXgiOjAsImxlZnQiOjEwNjYsInRvcCI6Mjc3LCJ3aWR0aCI6MzY0LCJoZWlnaHQiOjUyLCJjbGlja1giOjIxMiwiY2xpY2tZIjoyOSwiZGVzY3JpcHRpb24iOiIiLCJzdGF0ZXMiOiIiLCJkZWZhdWx0QWN0aW9uIjoiIiwidGVjaG5vbG9neSI6eyJ0ZWNoVHlwZSI6NiwicGxhdGZvcm1UeXBlIjoxMiwiYXBwbGljYXRpb25UeXBlIjozLCJwcm9jZXNzSUQiOiJUQS1DQlMtQ0hST01FLUFHRU5UIiwid2luSGFuZGxlIjoiIiwib2NyRW5naW5lIjpudWxsLCJpc0FkdmFuY2VkQ2FwdHVyZSI6ZmFsc2UsImlzU2lsdmVybGlnaHRUZWNobm9sb2d5IjpmYWxzZX0sImFjdGlvbnMiOm51bGwsInByb3BlcnRpZXMiOlt7Im5hbWUiOiJET01YUGF0aCIsInZhbHVlIjoiLy9pbnB1dFtAaWQ9J2VtYWlsJ10ifSx7Im5hbWUiOiJDU1MgU2VsZWN0b3IiLCJ2YWx1ZSI6ImlucHV0I2VtYWlsIn0seyJuYW1lIjoiSFRNTCBJRCIsInZhbHVlIjoiZW1haWwifSx7Im5hbWUiOiJIVE1MIE5hbWUiLCJ2YWx1ZSI6ImVtYWlsIn0seyJuYW1lIjoiSFRNTCBBbHQiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgVGFnIiwidmFsdWUiOiJJTlBVVCJ9LHsibmFtZSI6IkhUTUwgQ2xhc3MiLCJ2YWx1ZSI6ImlucHV0dGV4dCBfNTVyMSBfNmx1eSJ9LHsibmFtZSI6IkhUTUwgSW5uZXJUZXh0IiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFNvdXJjZUluZGV4IiwidmFsdWUiOiIwIn0seyJuYW1lIjoiSFRNTCBIcmVmIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFR5cGUiLCJ2YWx1ZSI6InRleHQifSx7Im5hbWUiOiJIVE1MIFZhbHVlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIENsYXNzSWQiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgVGl0bGUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgSGVpZ2h0IiwidmFsdWUiOiI1MiJ9LHsibmFtZSI6IkhUTUwgV2lkdGgiLCJ2YWx1ZSI6IjM2NCJ9LHsibmFtZSI6IkhUTUwgVGFnSW5kZXgiLCJ2YWx1ZSI6IjMifSx7Im5hbWUiOiJIVE1MIFRvcCIsInZhbHVlIjoiMTQ4In0seyJuYW1lIjoiSFRNTCBMZWZ0IiwidmFsdWUiOiIxMDU5In0seyJuYW1lIjoiSFRNTCBIYXNGcmFtZSIsInZhbHVlIjoiZmFsc2UifSx7Im5hbWUiOiJIVE1MIEZyYW1lU3JjIiwidmFsdWUiOiJodHRwczovL3d3dy5mYWNlYm9vay5jb20vIn0seyJuYW1lIjoiSFRNTCBGcmFtZU5hbWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgRnJhbWVQYXRoIiwidmFsdWUiOiIifSx7Im5hbWUiOiJGcmFtZURPTVhQYXRoIiwidmFsdWUiOiIifSx7Im5hbWUiOiJpbm5lckhUTUwiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6Im91dGVySFRNTCIsInZhbHVlIjoiPGlucHV0IHR5cGU9XCJ0ZXh0XCIgY2xhc3M9XCJpbnB1dHRleHQgXzU1cjEgXzZsdXlcIiBuYW1lPVwiZW1haWxcIiBpZD1cImVtYWlsXCIgZGF0YS10ZXN0aWQ9XCJyb3lhbC1lbWFpbFwiIHBsYWNlaG9sZGVyPVwiRW1haWwgb3IgcGhvbmUgbnVtYmVyXCIgYXV0b2ZvY3VzPVwiMVwiIGF1dG9jb21wbGV0ZT1cInVzZXJuYW1lIHdlYmF1dGhuXCIgYXJpYS1sYWJlbD1cIkVtYWlsIG9yIHBob25lIG51bWJlclwiPiJ9LHsibmFtZSI6IklzVmlzaWJsZSIsInZhbHVlIjoidHJ1ZSJ9XSwiYXR0cmlidXRlcyI6W3sibmFtZSI6IlVuaXF1ZUlEIiwidmFsdWUiOiIzZWMxMDdkMC1lODYyLTRhODQtOTM5MS03NTYwZjdlZmJiZTMifSx7Im5hbWUiOiJJRCIsInZhbHVlIjoiIn0seyJuYW1lIjoiTmFtZSIsInZhbHVlIjoiZW1haWwifSx7Im5hbWUiOiJWYWx1ZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiQ2xhc3MiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IlBhcmVudCIsInZhbHVlIjoiIn0seyJuYW1lIjoiV2luZG93VGl0bGUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IlJvbGUiLCJ2YWx1ZSI6IlRleHRCb3gifSx7Im5hbWUiOiJQYXRoIiwidmFsdWUiOiIyfDF8MXwxfDF8MXwtMXwxfDF8MXwzfDF8MSJ9LHsibmFtZSI6IkluZGV4IiwidmFsdWUiOiIwIn0seyJuYW1lIjoiTGVmdCIsInZhbHVlIjoiMTA2NiJ9LHsibmFtZSI6IlRvcCIsInZhbHVlIjoiMjc3In0seyJuYW1lIjoiV2lkdGgiLCJ2YWx1ZSI6IjM2NCJ9LHsibmFtZSI6IkhlaWdodCIsInZhbHVlIjoiNTIifSx7Im5hbWUiOiJDbGlja1giLCJ2YWx1ZSI6IjIxMiJ9LHsibmFtZSI6IkNsaWNrWSIsInZhbHVlIjoiMjkifSx7Im5hbWUiOiJEZXNjcmlwdGlvbiIsInZhbHVlIjoiIn0seyJuYW1lIjoiU3RhdGVzIiwidmFsdWUiOiIifSx7Im5hbWUiOiJEZWZhdWx0QWN0aW9uIiwidmFsdWUiOiIifV0sImlzTGlua2VkIjpmYWxzZX0sIm9ialBhcmVudCI6bnVsbCwib2JqSXRlbSI6bnVsbCwiY2hpbGRyZW4iOltdLCJpdGVtcyI6W10sInNlYXJjaENyaXRlcmlhIjpbNyw2MSw2Nyw1OSw1OCw4MF0sImVycm9yIjpudWxsLCJicm93c2VyRnJhbWV3b3JrIjoidW5kZWZpbmVkIiwiY2FwdHVyZVZlcnNpb24iOjQxMDAsImlzQ2VmV2luRm9ybXNBcHBsaWNhdGlvbiI6ZmFsc2UsImFkdmFuY2VQcm9wZXJ0aWVzIjp7ImFuY2VzdG9yRWxlbWVudCI6Ijxmb3JtPjxpbnB1dD48aW5wdXQ+PGRpdj48ZGl2PjxpbnB1dD48L2Rpdj48ZGl2PjxkaXY+PGlucHV0PjxkaXY+PGE+PGRpdj48ZGl2PjwvZGl2PjwvZGl2PjwvYT48L2Rpdj48L2Rpdj48L2Rpdj48L2Rpdj48aW5wdXQ+PGlucHV0PjxpbnB1dD48ZGl2PjxidXR0b24+PC9idXR0b24+PC9kaXY+PGRpdj48YT48L2E+PC9kaXY+PGRpdj48L2Rpdj48ZGl2PjxhPjwvYT48L2Rpdj48L2Zvcm0+IiwiY3NzUGF0aCI6IltdIiwiYWR2YW5jZVhwYXRoIjoiW1wiKCgvL3NwYW4gfCAvL3RleHQoKSlbbm9ybWFsaXplLXNwYWNlKCk9J0xvZyBJbiddL3ByZWNlZGluZzo6aW5wdXRbQHR5cGU9J3RleHQnIGFuZCBAcGxhY2Vob2xkZXI9J0VtYWlsIG9yIHBob25lIG51bWJlciddKVtsYXN0KCldXCIsXCIvL2RpdltAY2xhc3M9J182bHV4J10vL2lucHV0XCIsXCIvL2lucHV0W2NvbnRhaW5zKEBjbGFzcywnaW5wdXR0ZXh0IF81NXIxJyldXCIsXCJlbWFpbFwiLFwiLy9pbnB1dFtAaWQ9J2VtYWlsJ11cIixcImVtYWlsXCIsXCIvL2lucHV0W0BkYXRhLXRlc3RpZD0ncm95YWwtZW1haWwnXVwiLFwiLy9pbnB1dFtAcGxhY2Vob2xkZXI9J0VtYWlsIG9yIHBob25lIG51bWJlciddXCJdIiwicHJlY2VkaW5nVGV4dCI6IkxvZyBJbiIsImFuY2hvclRleHQiOiJMb2cgSW4ifX0=",
+                      "controlType": "TEXTBOX",
+                      "technologyType": "HTML",
+                      "browserType": "CHROME",
+                      "criteria": {
+                        "HTML Tag": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "INPUT"
+                          }
+                        },
+                        "UniqueID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "3ec107d0-e862-4a84-9391-7560f7efbbe3"
+                          }
+                        },
+                        "WindowTitle": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "innerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1066"
+                          }
+                        },
+                        "Description": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "DOMXPath": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "//input[@id='email']"
+                          }
+                        },
+                        "HTML Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "148"
+                          }
+                        },
+                        "HTML Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1059"
+                          }
+                        },
+                        "Parent": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ClickY": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "29"
+                          }
+                        },
+                        "HTML ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "email"
+                          }
+                        },
+                        "ClickX": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "212"
+                          }
+                        },
+                        "Index": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "outerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "<input type=\"text\" class=\"inputtext _55r1 _6luy\" name=\"email\" id=\"email\" data-testid=\"royal-email\" placeholder=\"Email or phone number\" autofocus=\"1\" autocomplete=\"username webauthn\" aria-label=\"Email or phone number\">"
+                          }
+                        },
+                        "HTML Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "inputtext _55r1 _6luy"
+                          }
+                        },
+                        "HTML FrameName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML HasFrame": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "false"
+                          }
+                        },
+                        "Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "email"
+                          }
+                        },
+                        "States": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Type": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "text"
+                          }
+                        },
+                        "HTML FramePath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "FrameDOMXPath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML InnerText": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Alt": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Href": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML SourceIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "ItemName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "52"
+                          }
+                        },
+                        "ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "364"
+                          }
+                        },
+                        "HTML Title": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Path": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "2|1|1|1|1|1|-1|1|1|1|3|1|1"
+                          }
+                        },
+                        "HTML Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "52"
+                          }
+                        },
+                        "HTML Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML TagIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "3"
+                          }
+                        },
+                        "Role": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "TextBox"
+                          }
+                        },
+                        "Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "277"
+                          }
+                        },
+                        "DefaultAction": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ItemValue": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML ClassId": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "364"
+                          }
+                        },
+                        "Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "email"
+                          }
+                        },
+                        "Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FrameSrc": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "https://www.facebook.com/"
+                          }
+                        },
+                        "IsVisible": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "true"
+                          }
+                        },
+                        "CSS Selector": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "input#email"
+                          }
+                        }
+                      },
+                      "isElevated": false,
+                      "capture": {
+                        "thumbnailMetadataPath": "e76b583f-20db-4df9-98b6-14b47c3605fa.png",
+                        "screenshotMetadataPath": "799c02b8-e9a3-458c-9772-1d7afec743d0.png",
+                        "screenshotRectangle": {
+                          "x": 1066,
+                          "y": 277,
+                          "width": 364,
+                          "height": 52
+                        },
+                        "thumbnailRectangle": {
+                          "x": 0,
+                          "y": 0,
+                          "width": 335,
+                          "height": 48
+                        },
+                        "securelyRecorded": false
+                      }
+                    },
+                    "uiObjectWindow": {
+                      "type": "WINDOW",
+                      "expression": "$Window1$"
+                    }
+                  }
+                },
+                {
+                  "name": "textboxAction",
+                  "value": {
+                    "type": "STRING",
+                    "string": "SETTEXT"
+                  }
+                },
+                {
+                  "name": "runInBackground",
+                  "value": {
+                    "type": "BOOLEAN",
+                    "boolean": false
+                  }
+                },
+                {
+                  "name": "typeOfInput",
+                  "value": {
+                    "type": "STRING",
+                    "string": "VALUE"
+                  }
+                },
+                {
+                  "name": "value",
+                  "value": {
+                    "type": "STRING",
+                    "string": "rachuri.sangamesh@gmail.com"
+                  }
+                },
+                {
+                  "name": "delay",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "5"
+                  }
+                },
+                {
+                  "name": "advancedWait",
+                  "value": {
+                    "type": "STRING",
+                    "string": "BASIC"
+                  }
+                },
+                {
+                  "name": "wait",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "740e5d83-3f16-4fe0-9b52-dc923e733720",
+              "commandName": "capture",
+              "packageName": "Recorder",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "uiObject",
+                  "value": {
+                    "type": "UIOBJECT",
+                    "uiObject": {
+                      "blob": "eyJvYmpOb2RlIjp7InVuaXF1ZUlEIjoiZjI3NTM2MTMtNDJiMS00NWExLTk2MDEtZjNjMjMzNGZhNjA2IiwiaWQiOiIiLCJuYW1lIjoicGFzcyIsInZhbHVlIjoiIiwiY2xhc3MiOiIiLCJwYXJlbnQiOiIiLCJ3aW5kb3dUaXRsZSI6IiIsInBhdGgiOnsib2JqUGF0aCI6W3siaW5kZXgiOjJ9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOi0xfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjozfSx7ImluZGV4IjotMX0seyJpbmRleCI6MX0seyJpbmRleCI6MX1dfSwicm9sZSI6NSwiaW5kZXgiOjAsImxlZnQiOjEwODMsInRvcCI6MzU2LCJ3aWR0aCI6MzAwLCJoZWlnaHQiOjIyLCJjbGlja1giOjUzLCJjbGlja1kiOjUsImRlc2NyaXB0aW9uIjoiIiwic3RhdGVzIjoiUHJvdGVjdGVkIiwiZGVmYXVsdEFjdGlvbiI6IiIsInRlY2hub2xvZ3kiOnsidGVjaFR5cGUiOjYsInBsYXRmb3JtVHlwZSI6MTIsImFwcGxpY2F0aW9uVHlwZSI6MywicHJvY2Vzc0lEIjoiVEEtQ0JTLUNIUk9NRS1BR0VOVCIsIndpbkhhbmRsZSI6IiIsIm9jckVuZ2luZSI6bnVsbCwiaXNBZHZhbmNlZENhcHR1cmUiOmZhbHNlLCJpc1NpbHZlcmxpZ2h0VGVjaG5vbG9neSI6ZmFsc2V9LCJhY3Rpb25zIjpudWxsLCJwcm9wZXJ0aWVzIjpbeyJuYW1lIjoiRE9NWFBhdGgiLCJ2YWx1ZSI6Ii8vaW5wdXRbQGlkPSdwYXNzJ10ifSx7Im5hbWUiOiJDU1MgU2VsZWN0b3IiLCJ2YWx1ZSI6ImlucHV0I3Bhc3MifSx7Im5hbWUiOiJIVE1MIElEIiwidmFsdWUiOiJwYXNzIn0seyJuYW1lIjoiSFRNTCBOYW1lIiwidmFsdWUiOiJwYXNzIn0seyJuYW1lIjoiSFRNTCBBbHQiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgVGFnIiwidmFsdWUiOiJJTlBVVCJ9LHsibmFtZSI6IkhUTUwgQ2xhc3MiLCJ2YWx1ZSI6ImlucHV0dGV4dCBfNTVyMSBfNmx1eSBfOW5waSJ9LHsibmFtZSI6IkhUTUwgSW5uZXJUZXh0IiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFNvdXJjZUluZGV4IiwidmFsdWUiOiIwIn0seyJuYW1lIjoiSFRNTCBIcmVmIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFR5cGUiLCJ2YWx1ZSI6InBhc3N3b3JkIn0seyJuYW1lIjoiSFRNTCBWYWx1ZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBDbGFzc0lkIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFRpdGxlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIEhlaWdodCIsInZhbHVlIjoiMjIifSx7Im5hbWUiOiJIVE1MIFdpZHRoIiwidmFsdWUiOiIzMDAifSx7Im5hbWUiOiJIVE1MIFRhZ0luZGV4IiwidmFsdWUiOiI0In0seyJuYW1lIjoiSFRNTCBUb3AiLCJ2YWx1ZSI6IjIyNyJ9LHsibmFtZSI6IkhUTUwgTGVmdCIsInZhbHVlIjoiMTA3NiJ9LHsibmFtZSI6IkhUTUwgSGFzRnJhbWUiLCJ2YWx1ZSI6ImZhbHNlIn0seyJuYW1lIjoiSFRNTCBGcmFtZVNyYyIsInZhbHVlIjoiaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tLyJ9LHsibmFtZSI6IkhUTUwgRnJhbWVOYW1lIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIEZyYW1lUGF0aCIsInZhbHVlIjoiIn0seyJuYW1lIjoiRnJhbWVET01YUGF0aCIsInZhbHVlIjoiIn0seyJuYW1lIjoiaW5uZXJIVE1MIiwidmFsdWUiOiIifSx7Im5hbWUiOiJvdXRlckhUTUwiLCJ2YWx1ZSI6IjxpbnB1dCB0eXBlPVwicGFzc3dvcmRcIiBjbGFzcz1cImlucHV0dGV4dCBfNTVyMSBfNmx1eSBfOW5waVwiIG5hbWU9XCJwYXNzXCIgaWQ9XCJwYXNzXCIgZGF0YS10ZXN0aWQ9XCJyb3lhbC1wYXNzXCIgcGxhY2Vob2xkZXI9XCJQYXNzd29yZFwiIGFyaWEtbGFiZWw9XCJQYXNzd29yZFwiPiJ9LHsibmFtZSI6IklzVmlzaWJsZSIsInZhbHVlIjoidHJ1ZSJ9XSwiYXR0cmlidXRlcyI6W3sibmFtZSI6IlVuaXF1ZUlEIiwidmFsdWUiOiJmMjc1MzYxMy00MmIxLTQ1YTEtOTYwMS1mM2MyMzM0ZmE2MDYifSx7Im5hbWUiOiJJRCIsInZhbHVlIjoiIn0seyJuYW1lIjoiTmFtZSIsInZhbHVlIjoicGFzcyJ9LHsibmFtZSI6IlZhbHVlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJDbGFzcyIsInZhbHVlIjoiIn0seyJuYW1lIjoiUGFyZW50IiwidmFsdWUiOiIifSx7Im5hbWUiOiJXaW5kb3dUaXRsZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiUm9sZSIsInZhbHVlIjoiVGV4dEJveCJ9LHsibmFtZSI6IlBhdGgiLCJ2YWx1ZSI6IjJ8MXwxfDF8MXwxfC0xfDF8MXwxfDN8LTF8MXwxIn0seyJuYW1lIjoiSW5kZXgiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJMZWZ0IiwidmFsdWUiOiIxMDgzIn0seyJuYW1lIjoiVG9wIiwidmFsdWUiOiIzNTYifSx7Im5hbWUiOiJXaWR0aCIsInZhbHVlIjoiMzAwIn0seyJuYW1lIjoiSGVpZ2h0IiwidmFsdWUiOiIyMiJ9LHsibmFtZSI6IkNsaWNrWCIsInZhbHVlIjoiNTMifSx7Im5hbWUiOiJDbGlja1kiLCJ2YWx1ZSI6IjUifSx7Im5hbWUiOiJEZXNjcmlwdGlvbiIsInZhbHVlIjoiIn0seyJuYW1lIjoiU3RhdGVzIiwidmFsdWUiOiJQcm90ZWN0ZWQifSx7Im5hbWUiOiJEZWZhdWx0QWN0aW9uIiwidmFsdWUiOiIifV0sImlzTGlua2VkIjpmYWxzZX0sIm9ialBhcmVudCI6bnVsbCwib2JqSXRlbSI6bnVsbCwiY2hpbGRyZW4iOltdLCJpdGVtcyI6W10sInNlYXJjaENyaXRlcmlhIjpbNyw2MSw2Nyw1OSw1OCw4MF0sImVycm9yIjpudWxsLCJicm93c2VyRnJhbWV3b3JrIjoidW5kZWZpbmVkIiwiY2FwdHVyZVZlcnNpb24iOjQxMDAsImlzQ2VmV2luRm9ybXNBcHBsaWNhdGlvbiI6ZmFsc2UsImFkdmFuY2VQcm9wZXJ0aWVzIjp7ImFuY2VzdG9yRWxlbWVudCI6Ijxmb3JtPjxpbnB1dD48aW5wdXQ+PGRpdj48ZGl2PjxpbnB1dD48L2Rpdj48ZGl2PjxkaXY+PGlucHV0PjxkaXY+PGE+PGRpdj48ZGl2PjwvZGl2PjwvZGl2PjwvYT48L2Rpdj48L2Rpdj48L2Rpdj48L2Rpdj48aW5wdXQ+PGlucHV0PjxpbnB1dD48ZGl2PjxidXR0b24+PC9idXR0b24+PC9kaXY+PGRpdj48YT48L2E+PC9kaXY+PGRpdj48L2Rpdj48ZGl2PjxhPjwvYT48L2Rpdj48L2Zvcm0+IiwiY3NzUGF0aCI6IltcImRpdiNwYXNzQ29udGFpbmVyXCJdIiwiYWR2YW5jZVhwYXRoIjoiW1wiKCgvL3NwYW4gfCAvL3RleHQoKSlbbm9ybWFsaXplLXNwYWNlKCk9J0xvZyBJbiddL3ByZWNlZGluZzo6aW5wdXRbQHR5cGU9J3Bhc3N3b3JkJyBhbmQgQHBsYWNlaG9sZGVyPSdQYXNzd29yZCddKVtsYXN0KCldXCIsXCIvL2RpdltAaWQ9J3Bhc3NDb250YWluZXInXS8vaW5wdXRbMV1cIixcIi8vZGl2W2NvbnRhaW5zKEBjbGFzcywnXzZsdXkgXzU1cjEnKV0vL2lucHV0WzFdXCIsXCIvL2lucHV0W0B0eXBlPSdwYXNzd29yZCddXCIsXCIoLy9pbnB1dFtjb250YWlucyhAY2xhc3MsJ2lucHV0dGV4dCBfNTVyMScpXSlbMl1cIixcInBhc3NcIixcIi8vaW5wdXRbQGlkPSdwYXNzJ11cIixcInBhc3NcIixcIi8vaW5wdXRbQGRhdGEtdGVzdGlkPSdyb3lhbC1wYXNzJ11cIixcIi8vaW5wdXRbQHBsYWNlaG9sZGVyPSdQYXNzd29yZCddXCJdIiwicHJlY2VkaW5nVGV4dCI6IkxvZyBJbiIsImFuY2hvclRleHQiOiJMb2cgSW4ifX0=",
+                      "controlType": "PASSWORD_TEXT",
+                      "technologyType": "HTML",
+                      "browserType": "CHROME",
+                      "criteria": {
+                        "HTML Tag": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "INPUT"
+                          }
+                        },
+                        "UniqueID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "f2753613-42b1-45a1-9601-f3c2334fa606"
+                          }
+                        },
+                        "WindowTitle": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "innerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1083"
+                          }
+                        },
+                        "Description": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "DOMXPath": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "//input[@id='pass']"
+                          }
+                        },
+                        "HTML Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "227"
+                          }
+                        },
+                        "HTML Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1076"
+                          }
+                        },
+                        "Parent": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ClickY": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "5"
+                          }
+                        },
+                        "HTML ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "pass"
+                          }
+                        },
+                        "ClickX": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "53"
+                          }
+                        },
+                        "Index": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "outerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "<input type=\"password\" class=\"inputtext _55r1 _6luy _9npi\" name=\"pass\" id=\"pass\" data-testid=\"royal-pass\" placeholder=\"Password\" aria-label=\"Password\">"
+                          }
+                        },
+                        "HTML Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "inputtext _55r1 _6luy _9npi"
+                          }
+                        },
+                        "HTML FrameName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML HasFrame": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "false"
+                          }
+                        },
+                        "Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "pass"
+                          }
+                        },
+                        "States": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Protected"
+                          }
+                        },
+                        "HTML Type": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "password"
+                          }
+                        },
+                        "HTML FramePath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "FrameDOMXPath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML InnerText": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Alt": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Href": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML SourceIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "ItemName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "22"
+                          }
+                        },
+                        "ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "300"
+                          }
+                        },
+                        "HTML Title": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Path": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "2|1|1|1|1|1|-1|1|1|1|3|-1|1|1"
+                          }
+                        },
+                        "HTML Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "22"
+                          }
+                        },
+                        "HTML Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML TagIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "4"
+                          }
+                        },
+                        "Role": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "TextBox"
+                          }
+                        },
+                        "Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "356"
+                          }
+                        },
+                        "DefaultAction": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ItemValue": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML ClassId": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "300"
+                          }
+                        },
+                        "Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "pass"
+                          }
+                        },
+                        "Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FrameSrc": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "https://www.facebook.com/"
+                          }
+                        },
+                        "IsVisible": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "true"
+                          }
+                        },
+                        "CSS Selector": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "input#pass"
+                          }
+                        }
+                      },
+                      "isElevated": false,
+                      "capture": {
+                        "thumbnailMetadataPath": "e6c15772-1ba3-4d37-8165-af2ec1f1d3b0.png",
+                        "screenshotMetadataPath": "e97309ec-514a-4f7b-8b66-2424b98cae8b.png",
+                        "screenshotRectangle": {
+                          "x": 1083,
+                          "y": 356,
+                          "width": 300,
+                          "height": 22
+                        },
+                        "thumbnailRectangle": {
+                          "x": 0,
+                          "y": 0,
+                          "width": 300,
+                          "height": 22
+                        },
+                        "securelyRecorded": false
+                      }
+                    },
+                    "uiObjectWindow": {
+                      "type": "WINDOW",
+                      "expression": "$Window1$"
+                    }
+                  }
+                },
+                {
+                  "name": "passwordtextAction",
+                  "value": {
+                    "type": "STRING",
+                    "string": "SETTEXT"
+                  }
+                },
+                {
+                  "name": "runInBackground",
+                  "value": {
+                    "type": "BOOLEAN",
+                    "boolean": false
+                  }
+                },
+                {
+                  "name": "valueCV",
+                  "value": {
+                    "type": "STRING",
+                    "string": "sangucandoit"
+                  }
+                },
+                {
+                  "name": "delay",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "5"
+                  }
+                },
+                {
+                  "name": "advancedWait",
+                  "value": {
+                    "type": "STRING",
+                    "string": "BASIC"
+                  }
+                },
+                {
+                  "name": "wait",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "1af5323d-bbac-47e3-aaf9-3172a31ffaa6",
+              "commandName": "capture",
+              "packageName": "Recorder",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "uiObject",
+                  "value": {
+                    "type": "UIOBJECT",
+                    "uiObject": {
+                      "blob": "eyJvYmpOb2RlIjp7InVuaXF1ZUlEIjoiNjBkZWI1NDMtZDM0My00MzZmLWIxOTMtMmY0ZjAzNWE0OGM1IiwiaWQiOiIiLCJuYW1lIjoibG9naW4iLCJ2YWx1ZSI6IiIsImNsYXNzIjoiIiwicGFyZW50IjoiIiwid2luZG93VGl0bGUiOiIiLCJwYXRoIjp7Im9ialBhdGgiOlt7ImluZGV4IjoyfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjotMX0seyJpbmRleCI6MX0seyJpbmRleCI6MX0seyJpbmRleCI6MX0seyJpbmRleCI6LTR9LHsiaW5kZXgiOjF9XX0sInJvbGUiOjEsImluZGV4IjowLCJsZWZ0IjoxMDY2LCJ0b3AiOjQwOSwid2lkdGgiOjM2NCwiaGVpZ2h0Ijo0OCwiY2xpY2tYIjoxNjQsImNsaWNrWSI6MTQsImRlc2NyaXB0aW9uIjoiIiwic3RhdGVzIjoiIiwiZGVmYXVsdEFjdGlvbiI6IiIsInRlY2hub2xvZ3kiOnsidGVjaFR5cGUiOjYsInBsYXRmb3JtVHlwZSI6MTIsImFwcGxpY2F0aW9uVHlwZSI6MywicHJvY2Vzc0lEIjoiVEEtQ0JTLUNIUk9NRS1BR0VOVCIsIndpbkhhbmRsZSI6IiIsIm9jckVuZ2luZSI6bnVsbCwiaXNBZHZhbmNlZENhcHR1cmUiOmZhbHNlLCJpc1NpbHZlcmxpZ2h0VGVjaG5vbG9neSI6ZmFsc2V9LCJhY3Rpb25zIjpudWxsLCJwcm9wZXJ0aWVzIjpbeyJuYW1lIjoiRE9NWFBhdGgiLCJ2YWx1ZSI6Ii8vYnV0dG9uW0BuYW1lPSdsb2dpbiddIn0seyJuYW1lIjoiQ1NTIFNlbGVjdG9yIiwidmFsdWUiOiJidXR0b24jdV8wXzVfbUIifSx7Im5hbWUiOiJIVE1MIElEIiwidmFsdWUiOiJ1XzBfNV9tQiJ9LHsibmFtZSI6IkhUTUwgTmFtZSIsInZhbHVlIjoibG9naW4ifSx7Im5hbWUiOiJIVE1MIEFsdCIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBUYWciLCJ2YWx1ZSI6IkJVVFRPTiJ9LHsibmFtZSI6IkhUTUwgQ2xhc3MiLCJ2YWx1ZSI6Il80MmZ0IF80ankwIF82bHRoIF80ank2IF80ankxIHNlbGVjdGVkIF81MXN5In0seyJuYW1lIjoiSFRNTCBJbm5lclRleHQiLCJ2YWx1ZSI6IkxvZyBJbiJ9LHsibmFtZSI6IkhUTUwgU291cmNlSW5kZXgiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJIVE1MIEhyZWYiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgVHlwZSIsInZhbHVlIjoic3VibWl0In0seyJuYW1lIjoiSFRNTCBWYWx1ZSIsInZhbHVlIjoiMSJ9LHsibmFtZSI6IkhUTUwgQ2xhc3NJZCIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBUaXRsZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBIZWlnaHQiLCJ2YWx1ZSI6IjQ4In0seyJuYW1lIjoiSFRNTCBXaWR0aCIsInZhbHVlIjoiMzY0In0seyJuYW1lIjoiSFRNTCBUYWdJbmRleCIsInZhbHVlIjoiMSJ9LHsibmFtZSI6IkhUTUwgVG9wIiwidmFsdWUiOiIyODAifSx7Im5hbWUiOiJIVE1MIExlZnQiLCJ2YWx1ZSI6IjEwNTkifSx7Im5hbWUiOiJIVE1MIEhhc0ZyYW1lIiwidmFsdWUiOiJmYWxzZSJ9LHsibmFtZSI6IkhUTUwgRnJhbWVTcmMiLCJ2YWx1ZSI6Imh0dHBzOi8vd3d3LmZhY2Vib29rLmNvbS8ifSx7Im5hbWUiOiJIVE1MIEZyYW1lTmFtZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBGcmFtZVBhdGgiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkZyYW1lRE9NWFBhdGgiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6ImlubmVySFRNTCIsInZhbHVlIjoiTG9nIEluIn0seyJuYW1lIjoib3V0ZXJIVE1MIiwidmFsdWUiOiI8YnV0dG9uIHZhbHVlPVwiMVwiIGNsYXNzPVwiXzQyZnQgXzRqeTAgXzZsdGggXzRqeTYgXzRqeTEgc2VsZWN0ZWQgXzUxc3lcIiBuYW1lPVwibG9naW5cIiBkYXRhLXRlc3RpZD1cInJveWFsLWxvZ2luLWJ1dHRvblwiIHR5cGU9XCJzdWJtaXRcIiBpZD1cInVfMF81X21CXCI+TG9nIEluPC9idXR0b24+In0seyJuYW1lIjoiSXNWaXNpYmxlIiwidmFsdWUiOiJ0cnVlIn1dLCJhdHRyaWJ1dGVzIjpbeyJuYW1lIjoiVW5pcXVlSUQiLCJ2YWx1ZSI6IjYwZGViNTQzLWQzNDMtNDM2Zi1iMTkzLTJmNGYwMzVhNDhjNSJ9LHsibmFtZSI6IklEIiwidmFsdWUiOiIifSx7Im5hbWUiOiJOYW1lIiwidmFsdWUiOiJsb2dpbiJ9LHsibmFtZSI6IlZhbHVlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJDbGFzcyIsInZhbHVlIjoiIn0seyJuYW1lIjoiUGFyZW50IiwidmFsdWUiOiIifSx7Im5hbWUiOiJXaW5kb3dUaXRsZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiUm9sZSIsInZhbHVlIjoiUHVzaEJ1dHRvbiJ9LHsibmFtZSI6IlBhdGgiLCJ2YWx1ZSI6IjJ8MXwxfDF8MXwxfC0xfDF8MXwxfC00fDEifSx7Im5hbWUiOiJJbmRleCIsInZhbHVlIjoiMCJ9LHsibmFtZSI6IkxlZnQiLCJ2YWx1ZSI6IjEwNjYifSx7Im5hbWUiOiJUb3AiLCJ2YWx1ZSI6IjQwOSJ9LHsibmFtZSI6IldpZHRoIiwidmFsdWUiOiIzNjQifSx7Im5hbWUiOiJIZWlnaHQiLCJ2YWx1ZSI6IjQ4In0seyJuYW1lIjoiQ2xpY2tYIiwidmFsdWUiOiIxNjQifSx7Im5hbWUiOiJDbGlja1kiLCJ2YWx1ZSI6IjE0In0seyJuYW1lIjoiRGVzY3JpcHRpb24iLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IlN0YXRlcyIsInZhbHVlIjoiIn0seyJuYW1lIjoiRGVmYXVsdEFjdGlvbiIsInZhbHVlIjoiIn1dLCJpc0xpbmtlZCI6ZmFsc2V9LCJvYmpQYXJlbnQiOm51bGwsIm9iakl0ZW0iOm51bGwsImNoaWxkcmVuIjpbXSwiaXRlbXMiOltdLCJzZWFyY2hDcml0ZXJpYSI6WzcsNjEsNjcsNTksNTgsNjYsODBdLCJlcnJvciI6bnVsbCwiYnJvd3NlckZyYW1ld29yayI6InVuZGVmaW5lZCIsImNhcHR1cmVWZXJzaW9uIjo0MTAwLCJpc0NlZldpbkZvcm1zQXBwbGljYXRpb24iOmZhbHNlLCJhZHZhbmNlUHJvcGVydGllcyI6eyJhbmNlc3RvckVsZW1lbnQiOiI8ZGl2PjxkaXY+PGltZz48L2Rpdj48aDI+PC9oMj48L2Rpdj4iLCJjc3NQYXRoIjoiW10iLCJhZHZhbmNlWHBhdGgiOiJbXCIoKC8vc3BhbiB8IC8vdGV4dCgpKVtub3JtYWxpemUtc3BhY2UoKT0nRm9yZ290IHBhc3N3b3JkPyddL3ByZWNlZGluZzo6YnV0dG9uW0B0eXBlPSdzdWJtaXQnXSlbbGFzdCgpXVwiLFwiLy9kaXZbQGNsYXNzPSdfNmx0ZyddLy9idXR0b25bMV1cIixcIi8vYnV0dG9uW2NvbnRhaW5zKEBjbGFzcywnXzQyZnQgXzRqeTAnKV1cIixcImxvZ2luXCIsXCIvL2J1dHRvbltAZGF0YS10ZXN0aWQ9J3JveWFsLWxvZ2luLWJ1dHRvbiddXCIsXCIvL2J1dHRvbltAdHlwZT0nc3VibWl0J11cIixcIi8vYnV0dG9uW0BpZD0ndV8wXzVfbUInXVwiLFwidV8wXzVfbUJcIixcIkxvZyBJblwiXSIsInByZWNlZGluZ1RleHQiOiJDb25uZWN0IHdpdGggZnJpZW5kcyBhbmQgdGhlIHdvcmxkIGFyb3VuZCB5b3Ugb24gRmFjZWJvb2suIiwiYW5jaG9yVGV4dCI6IkZvcmdvdCBwYXNzd29yZD8ifX0=",
+                      "controlType": "BUTTON",
+                      "technologyType": "HTML",
+                      "browserType": "CHROME",
+                      "criteria": {
+                        "HTML Tag": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "BUTTON"
+                          }
+                        },
+                        "UniqueID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "60deb543-d343-436f-b193-2f4f035a48c5"
+                          }
+                        },
+                        "WindowTitle": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "innerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Log In"
+                          }
+                        },
+                        "Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1066"
+                          }
+                        },
+                        "Description": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "DOMXPath": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "//button[@name='login']"
+                          }
+                        },
+                        "HTML Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "280"
+                          }
+                        },
+                        "HTML Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1059"
+                          }
+                        },
+                        "Parent": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ClickY": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "14"
+                          }
+                        },
+                        "HTML ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "u_0_5_mB"
+                          }
+                        },
+                        "ClickX": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "164"
+                          }
+                        },
+                        "Index": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "outerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "<button value=\"1\" class=\"_42ft _4jy0 _6lth _4jy6 _4jy1 selected _51sy\" name=\"login\" data-testid=\"royal-login-button\" type=\"submit\" id=\"u_0_5_mB\">Log In</button>"
+                          }
+                        },
+                        "HTML Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "_42ft _4jy0 _6lth _4jy6 _4jy1 selected _51sy"
+                          }
+                        },
+                        "HTML FrameName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML HasFrame": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "false"
+                          }
+                        },
+                        "Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "login"
+                          }
+                        },
+                        "States": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Type": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "submit"
+                          }
+                        },
+                        "HTML FramePath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "FrameDOMXPath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML InnerText": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Log In"
+                          }
+                        },
+                        "HTML Alt": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Href": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML SourceIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "ItemName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "48"
+                          }
+                        },
+                        "ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "364"
+                          }
+                        },
+                        "HTML Title": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Path": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "2|1|1|1|1|1|-1|1|1|1|-4|1"
+                          }
+                        },
+                        "HTML Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "48"
+                          }
+                        },
+                        "HTML Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1"
+                          }
+                        },
+                        "HTML TagIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1"
+                          }
+                        },
+                        "Role": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "PushButton"
+                          }
+                        },
+                        "Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "409"
+                          }
+                        },
+                        "DefaultAction": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ItemValue": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML ClassId": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "364"
+                          }
+                        },
+                        "Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "login"
+                          }
+                        },
+                        "Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FrameSrc": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "https://www.facebook.com/"
+                          }
+                        },
+                        "IsVisible": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "true"
+                          }
+                        },
+                        "CSS Selector": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "button#u_0_5_mB"
+                          }
+                        }
+                      },
+                      "isElevated": false,
+                      "capture": {
+                        "thumbnailMetadataPath": "7d9bcab5-2570-4e07-9521-5031c980fda1.png",
+                        "screenshotMetadataPath": "7a5e35f4-caaf-41af-ac13-d6a97f345418.png",
+                        "screenshotRectangle": {
+                          "x": 1066,
+                          "y": 409,
+                          "width": 364,
+                          "height": 48
+                        },
+                        "thumbnailRectangle": {
+                          "x": 0,
+                          "y": 0,
+                          "width": 345,
+                          "height": 45
+                        },
+                        "securelyRecorded": false
+                      }
+                    },
+                    "uiObjectWindow": {
+                      "type": "WINDOW",
+                      "expression": "$Window1$"
+                    }
+                  }
+                },
+                {
+                  "name": "buttonAction",
+                  "value": {
+                    "type": "STRING",
+                    "string": "CLICK"
+                  }
+                },
+                {
+                  "name": "runInBackground",
+                  "value": {
+                    "type": "BOOLEAN",
+                    "boolean": false
+                  }
+                },
+                {
+                  "name": "advancedWait",
+                  "value": {
+                    "type": "STRING",
+                    "string": "BASIC"
+                  }
+                },
+                {
+                  "name": "wait",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "5eeffd0d-7594-4a89-be69-3dba34e06158",
+              "commandName": "messageBox",
+              "packageName": "MessageBox",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "title",
+                  "value": {
+                    "type": "STRING",
+                    "string": "Automation Anywhere Enterprise Client"
+                  }
+                },
+                {
+                  "name": "content",
+                  "value": {
+                    "type": "STRING",
+                    "string": "Facebook is opened\n"
+                  }
+                },
+                {
+                  "name": "scrollLines",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "30"
+                  }
+                },
+                {
+                  "name": "closeMsgBox",
+                  "value": {
+                    "type": "BOOLEAN",
+                    "boolean": true
+                  }
+                },
+                {
+                  "name": "timeOut",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "3ba9862c-a01a-4bf5-a8e6-c5a520d98994",
+              "commandName": "delay",
+              "packageName": "Delay",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "delayType",
+                  "value": {
+                    "type": "STRING",
+                    "string": "REGULAR"
+                  }
+                },
+                {
+                  "name": "delayTime",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "10"
+                  }
+                },
+                {
+                  "name": "timeUnit",
+                  "value": {
+                    "type": "STRING",
+                    "string": "SECONDS"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "f7901494-1c7e-429c-9bca-cbbca938e5fa",
+              "commandName": "messageBox",
+              "packageName": "MessageBox",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "title",
+                  "value": {
+                    "type": "STRING",
+                    "string": "logout "
+                  }
+                },
+                {
+                  "name": "content",
+                  "value": {
+                    "type": "STRING",
+                    "string": "now logging out of facebook"
+                  }
+                },
+                {
+                  "name": "scrollLines",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "30"
+                  }
+                },
+                {
+                  "name": "closeMsgBox",
+                  "value": {
+                    "type": "BOOLEAN",
+                    "boolean": true
+                  }
+                },
+                {
+                  "name": "timeOut",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "966ab4c0-f5d6-4a22-9990-2396c041a6de",
+              "commandName": "capture",
+              "packageName": "Recorder",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "uiObject",
+                  "value": {
+                    "type": "UIOBJECT",
+                    "uiObject": {
+                      "blob": "eyJvYmpOb2RlIjp7InVuaXF1ZUlEIjoiY2JlOWU3MjctMjc0My00ZjkxLWFkNDctN2JlNGU2MjAyZmQ3IiwiaWQiOiIiLCJuYW1lIjoiIiwidmFsdWUiOiIiLCJjbGFzcyI6IiIsInBhcmVudCI6IiIsIndpbmRvd1RpdGxlIjoiIiwicGF0aCI6eyJvYmpQYXRoIjpbeyJpbmRleCI6MjM5fSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjozfSx7ImluZGV4IjotMX0seyJpbmRleCI6MX0seyJpbmRleCI6LTF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOi0xfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfV19LCJyb2xlIjowLCJpbmRleCI6MCwibGVmdCI6MTg3OSwidG9wIjoxNjAsIndpZHRoIjowLCJoZWlnaHQiOjAsImNsaWNrWCI6MTMsImNsaWNrWSI6MTEsImRlc2NyaXB0aW9uIjoiIiwic3RhdGVzIjoiIiwiZGVmYXVsdEFjdGlvbiI6IiIsInRlY2hub2xvZ3kiOnsidGVjaFR5cGUiOjYsInBsYXRmb3JtVHlwZSI6MTIsImFwcGxpY2F0aW9uVHlwZSI6MywicHJvY2Vzc0lEIjoiVEEtQ0JTLUNIUk9NRS1BR0VOVCIsIndpbkhhbmRsZSI6IiIsIm9jckVuZ2luZSI6bnVsbCwiaXNBZHZhbmNlZENhcHR1cmUiOmZhbHNlLCJpc1NpbHZlcmxpZ2h0VGVjaG5vbG9neSI6ZmFsc2V9LCJhY3Rpb25zIjpudWxsLCJwcm9wZXJ0aWVzIjpbeyJuYW1lIjoiRE9NWFBhdGgiLCJ2YWx1ZSI6Ii9odG1sL2JvZHkvZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsyXS9kaXZbNV0vZGl2WzFdL3NwYW5bMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzJdL2RpdlsxXS9kaXZbMV0vc3ZnWzFdL2dbMV0vcGF0aFsxXSJ9LHsibmFtZSI6IkNTUyBTZWxlY3RvciIsInZhbHVlIjoiZGl2I21vdW50XzBfMF9iND5kaXY+ZGl2PmRpdj5kaXY6bnRoLW9mLXR5cGUoMik+ZGl2Om50aC1vZi10eXBlKDUpPmRpdj5zcGFuPmRpdj5kaXY+ZGl2PmRpdjpudGgtb2YtdHlwZSgyKT5kaXY+ZGl2PnN2Zz5nPnBhdGgifSx7Im5hbWUiOiJIVE1MIElEIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIE5hbWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgQWx0IiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFRhZyIsInZhbHVlIjoicGF0aCJ9LHsibmFtZSI6IkhUTUwgQ2xhc3MiLCJ2YWx1ZSI6IltvYmplY3QgU1ZHQW5pbWF0ZWRTdHJpbmddIn0seyJuYW1lIjoiSFRNTCBJbm5lclRleHQiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgU291cmNlSW5kZXgiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJIVE1MIEhyZWYiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgVHlwZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBWYWx1ZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBDbGFzc0lkIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFRpdGxlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIEhlaWdodCIsInZhbHVlIjoiMCJ9LHsibmFtZSI6IkhUTUwgV2lkdGgiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJIVE1MIFRhZ0luZGV4IiwidmFsdWUiOiIxOSJ9LHsibmFtZSI6IkhUTUwgVG9wIiwidmFsdWUiOiIwIn0seyJuYW1lIjoiSFRNTCBMZWZ0IiwidmFsdWUiOiIwIn0seyJuYW1lIjoiSFRNTCBIYXNGcmFtZSIsInZhbHVlIjoiZmFsc2UifSx7Im5hbWUiOiJIVE1MIEZyYW1lU3JjIiwidmFsdWUiOiJodHRwczovL3d3dy5mYWNlYm9vay5jb20vIn0seyJuYW1lIjoiSFRNTCBGcmFtZU5hbWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgRnJhbWVQYXRoIiwidmFsdWUiOiIifSx7Im5hbWUiOiJGcmFtZURPTVhQYXRoIiwidmFsdWUiOiIifSx7Im5hbWUiOiJpbm5lckhUTUwiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6Im91dGVySFRNTCIsInZhbHVlIjoiPHBhdGggZmlsbC1ydWxlPVwibm9uemVyb1wiIGQ9XCJNNDUyLjcwNyA1NDkuMjkzYTEgMSAwIDAgMC0xLjQxNCAxLjQxNGw0IDRhMSAxIDAgMCAwIDEuNDE0IDBsNC00YTEgMSAwIDAgMC0xLjQxNC0xLjQxNEw0NTYgNTUyLjU4NmwtMy4yOTMtMy4yOTN6XCI+PC9wYXRoPiJ9LHsibmFtZSI6IklzVmlzaWJsZSIsInZhbHVlIjoidHJ1ZSJ9XSwiYXR0cmlidXRlcyI6W3sibmFtZSI6IlVuaXF1ZUlEIiwidmFsdWUiOiJjYmU5ZTcyNy0yNzQzLTRmOTEtYWQ0Ny03YmU0ZTYyMDJmZDcifSx7Im5hbWUiOiJJRCIsInZhbHVlIjoiIn0seyJuYW1lIjoiTmFtZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiVmFsdWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkNsYXNzIiwidmFsdWUiOiIifSx7Im5hbWUiOiJQYXJlbnQiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IldpbmRvd1RpdGxlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJSb2xlIiwidmFsdWUiOiJDbGllbnQifSx7Im5hbWUiOiJQYXRoIiwidmFsdWUiOiIyMzl8MXwxfDF8M3wtMXwxfC0xfDF8MXwxfC0xfDF8MXwxfDF8MSJ9LHsibmFtZSI6IkluZGV4IiwidmFsdWUiOiIwIn0seyJuYW1lIjoiTGVmdCIsInZhbHVlIjoiMTg3OSJ9LHsibmFtZSI6IlRvcCIsInZhbHVlIjoiMTYwIn0seyJuYW1lIjoiV2lkdGgiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJIZWlnaHQiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJDbGlja1giLCJ2YWx1ZSI6IjEzIn0seyJuYW1lIjoiQ2xpY2tZIiwidmFsdWUiOiIxMSJ9LHsibmFtZSI6IkRlc2NyaXB0aW9uIiwidmFsdWUiOiIifSx7Im5hbWUiOiJTdGF0ZXMiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkRlZmF1bHRBY3Rpb24iLCJ2YWx1ZSI6IiJ9XSwiaXNMaW5rZWQiOmZhbHNlfSwib2JqUGFyZW50IjpudWxsLCJvYmpJdGVtIjpudWxsLCJjaGlsZHJlbiI6W10sIml0ZW1zIjpbXSwic2VhcmNoQ3JpdGVyaWEiOls3LDYxLDgwXSwiZXJyb3IiOm51bGwsImJyb3dzZXJGcmFtZXdvcmsiOiJ1bmRlZmluZWQiLCJjYXB0dXJlVmVyc2lvbiI6NDEwMCwiaXNDZWZXaW5Gb3Jtc0FwcGxpY2F0aW9uIjpmYWxzZSwiYWR2YW5jZVByb3BlcnRpZXMiOnsiYW5jZXN0b3JFbGVtZW50IjoiIiwiY3NzUGF0aCI6IiIsImFkdmFuY2VYcGF0aCI6IiIsInByZWNlZGluZ1RleHQiOiIiLCJhbmNob3JUZXh0IjoiIn19",
+                      "controlType": "CLIENT",
+                      "technologyType": "HTML",
+                      "browserType": "CHROME",
+                      "criteria": {
+                        "HTML Tag": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "path"
+                          }
+                        },
+                        "UniqueID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "cbe9e727-2743-4f91-ad47-7be4e6202fd7"
+                          }
+                        },
+                        "WindowTitle": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "innerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1879"
+                          }
+                        },
+                        "Description": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "DOMXPath": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "/html/body/div[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/svg[1]/g[1]/path[1]"
+                          }
+                        },
+                        "HTML Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "HTML Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "Parent": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ClickY": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "11"
+                          }
+                        },
+                        "HTML ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ClickX": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "13"
+                          }
+                        },
+                        "Index": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "outerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "<path fill-rule=\"nonzero\" d=\"M452.707 549.293a1 1 0 0 0-1.414 1.414l4 4a1 1 0 0 0 1.414 0l4-4a1 1 0 0 0-1.414-1.414L456 552.586l-3.293-3.293z\"></path>"
+                          }
+                        },
+                        "HTML Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "[object SVGAnimatedString]"
+                          }
+                        },
+                        "HTML FrameName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML HasFrame": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "false"
+                          }
+                        },
+                        "Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "States": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Type": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FramePath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "FrameDOMXPath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML InnerText": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Alt": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Href": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML SourceIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "ItemName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "HTML Title": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Path": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "239|1|1|1|3|-1|1|-1|1|1|1|-1|1|1|1|1|1"
+                          }
+                        },
+                        "HTML Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "HTML Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML TagIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "19"
+                          }
+                        },
+                        "Role": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Client"
+                          }
+                        },
+                        "Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "160"
+                          }
+                        },
+                        "DefaultAction": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ItemValue": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML ClassId": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FrameSrc": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "https://www.facebook.com/"
+                          }
+                        },
+                        "IsVisible": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "true"
+                          }
+                        },
+                        "CSS Selector": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "div#mount_0_0_b4>div>div>div>div:nth-of-type(2)>div:nth-of-type(5)>div>span>div>div>div>div:nth-of-type(2)>div>div>svg>g>path"
+                          }
+                        }
+                      },
+                      "isElevated": false,
+                      "capture": {
+                        "thumbnailMetadataPath": "678d611a-70f6-4a54-a6d4-2574f2946876.png",
+                        "screenshotMetadataPath": "42da3b52-cd07-48d6-a38c-903bde60dc62.png",
+                        "screenshotRectangle": {
+                          "x": 1879,
+                          "y": 160,
+                          "width": 0,
+                          "height": 0
+                        },
+                        "thumbnailRectangle": {
+                          "x": 0,
+                          "y": 0,
+                          "width": 0,
+                          "height": 0
+                        },
+                        "securelyRecorded": false
+                      }
+                    },
+                    "uiObjectWindow": {
+                      "type": "WINDOW",
+                      "expression": "$Window7$"
+                    }
+                  }
+                },
+                {
+                  "name": "clientAction",
+                  "value": {
+                    "type": "STRING",
+                    "string": "CLICK"
+                  }
+                },
+                {
+                  "name": "runInBackground",
+                  "value": {
+                    "type": "BOOLEAN",
+                    "boolean": false
+                  }
+                },
+                {
+                  "name": "advancedWait",
+                  "value": {
+                    "type": "STRING",
+                    "string": "BASIC"
+                  }
+                },
+                {
+                  "name": "wait",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "8da59171-41cc-490e-ac55-5783ca626611",
+              "commandName": "capture",
+              "packageName": "Recorder",
+              "disabled": true,
+              "attributes": [
+                {
+                  "id": "",
+                  "name": "uiObject",
+                  "attributes": [],
+                  "operator": "NONE",
+                  "value": {
+                    "type": "UIOBJECT",
+                    "list": [],
+                    "dictionary": [],
+                    "uiObject": {
+                      "blob": "eyJvYmpOb2RlIjp7InVuaXF1ZUlEIjoiNjQ2ZWE5MDUtNjgyZi00ZWI0LTlhYzgtNmUyNDA0YzhkNmZmIiwiaWQiOiIiLCJuYW1lIjoiIiwidmFsdWUiOiIiLCJjbGFzcyI6IiIsInBhcmVudCI6IiIsIndpbmRvd1RpdGxlIjoiIiwicGF0aCI6eyJvYmpQYXRoIjpbeyJpbmRleCI6MjM5fSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjozfSx7ImluZGV4IjotMX0seyJpbmRleCI6MX0seyJpbmRleCI6LTF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOi0xfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfV19LCJyb2xlIjowLCJpbmRleCI6MCwibGVmdCI6MTg3NywidG9wIjoxNTcsIndpZHRoIjowLCJoZWlnaHQiOjAsImNsaWNrWCI6MTIsImNsaWNrWSI6MTIsImRlc2NyaXB0aW9uIjoiIiwic3RhdGVzIjoiIiwiZGVmYXVsdEFjdGlvbiI6IiIsInRlY2hub2xvZ3kiOnsidGVjaFR5cGUiOjYsInBsYXRmb3JtVHlwZSI6MTIsImFwcGxpY2F0aW9uVHlwZSI6MywicHJvY2Vzc0lEIjoiVEEtQ0JTLUNIUk9NRS1BR0VOVCIsIndpbkhhbmRsZSI6IiIsIm9jckVuZ2luZSI6bnVsbCwiaXNBZHZhbmNlZENhcHR1cmUiOmZhbHNlLCJpc1NpbHZlcmxpZ2h0VGVjaG5vbG9neSI6ZmFsc2V9LCJhY3Rpb25zIjpudWxsLCJwcm9wZXJ0aWVzIjpbeyJuYW1lIjoiRE9NWFBhdGgiLCJ2YWx1ZSI6Ii9odG1sL2JvZHkvZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsyXS9kaXZbNV0vZGl2WzFdL3NwYW5bMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzJdL2RpdlsxXS9kaXZbMV0vc3ZnWzFdIn0seyJuYW1lIjoiQ1NTIFNlbGVjdG9yIiwidmFsdWUiOiJkaXYjbW91bnRfMF8wX2I0PmRpdj5kaXY+ZGl2PmRpdjpudGgtb2YtdHlwZSgyKT5kaXY6bnRoLW9mLXR5cGUoNSk+ZGl2PnNwYW4+ZGl2PmRpdj5kaXY+ZGl2Om50aC1vZi10eXBlKDIpPmRpdj5kaXY+c3ZnIn0seyJuYW1lIjoiSFRNTCBJRCIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBOYW1lIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIEFsdCIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBUYWciLCJ2YWx1ZSI6InN2ZyJ9LHsibmFtZSI6IkhUTUwgQ2xhc3MiLCJ2YWx1ZSI6IltvYmplY3QgU1ZHQW5pbWF0ZWRTdHJpbmddIn0seyJuYW1lIjoiSFRNTCBJbm5lclRleHQiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgU291cmNlSW5kZXgiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJIVE1MIEhyZWYiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgVHlwZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBWYWx1ZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBDbGFzc0lkIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFRpdGxlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIEhlaWdodCIsInZhbHVlIjoiMCJ9LHsibmFtZSI6IkhUTUwgV2lkdGgiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJIVE1MIFRhZ0luZGV4IiwidmFsdWUiOiIxMyJ9LHsibmFtZSI6IkhUTUwgVG9wIiwidmFsdWUiOiIwIn0seyJuYW1lIjoiSFRNTCBMZWZ0IiwidmFsdWUiOiIwIn0seyJuYW1lIjoiSFRNTCBIYXNGcmFtZSIsInZhbHVlIjoiZmFsc2UifSx7Im5hbWUiOiJIVE1MIEZyYW1lU3JjIiwidmFsdWUiOiJodHRwczovL3d3dy5mYWNlYm9vay5jb20vIn0seyJuYW1lIjoiSFRNTCBGcmFtZU5hbWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgRnJhbWVQYXRoIiwidmFsdWUiOiIifSx7Im5hbWUiOiJGcmFtZURPTVhQYXRoIiwidmFsdWUiOiIifSx7Im5hbWUiOiJpbm5lckhUTUwiLCJ2YWx1ZSI6IjxnIGZpbGwtcnVsZT1cImV2ZW5vZGRcIiB0cmFuc2Zvcm09XCJ0cmFuc2xhdGUoLTQ0OCAtNTQ0KVwiPjxwYXRoIGZpbGwtcnVsZT1cIm5vbnplcm9cIiBkPVwiTTQ1Mi43MDcgNTQ5LjI5M2ExIDEgMCAwIDAtMS40MTQgMS40MTRsNCA0YTEgMSAwIDAgMCAxLjQxNCAwbDQtNGExIDEgMCAwIDAtMS40MTQtMS40MTRMNDU2IDU1Mi41ODZsLTMuMjkzLTMuMjkzelwiPjwvcGF0aD48L2c+In0seyJuYW1lIjoib3V0ZXJIVE1MIiwidmFsdWUiOiI8c3ZnIHZpZXdCb3g9XCIwIDAgMTYgMTZcIiB3aWR0aD1cIjEyXCIgaGVpZ2h0PVwiMTJcIiBmaWxsPVwiY3VycmVudENvbG9yXCIgY2xhc3M9XCJ4MTRyaDdoZCB4MWxsaWlocSB4MXR6amg1bCB4MWs5MG1zdSB4Mmg3cm1qIHgxcWZ1enRxXCIgc3R5bGU9XCItLXgtY29sb3I6IHZhcigtLXByaW1hcnktaWNvbik7XCI+PGcgZmlsbC1ydWxlPVwiZXZlbm9kZFwiIHRyYW5zZm9ybT1cInRyYW5zbGF0ZSgtNDQ4IC01NDQpXCI+PHBhdGggZmlsbC1ydWxlPVwibm9uemVyb1wiIGQ9XCJNNDUyLjcwNyA1NDkuMjkzYTEgMSAwIDAgMC0xLjQxNCAxLjQxNGw0IDRhMSAxIDAgMCAwIDEuNDE0IDBsNC00YTEgMSAwIDAgMC0xLjQxNC0xLjQxNEw0NTYgNTUyLjU4NmwtMy4yOTMtMy4yOTN6XCI+PC9wYXRoPjwvZz48L3N2Zz4ifSx7Im5hbWUiOiJJc1Zpc2libGUiLCJ2YWx1ZSI6InRydWUifV0sImF0dHJpYnV0ZXMiOlt7Im5hbWUiOiJVbmlxdWVJRCIsInZhbHVlIjoiNjQ2ZWE5MDUtNjgyZi00ZWI0LTlhYzgtNmUyNDA0YzhkNmZmIn0seyJuYW1lIjoiSUQiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6Ik5hbWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IlZhbHVlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJDbGFzcyIsInZhbHVlIjoiIn0seyJuYW1lIjoiUGFyZW50IiwidmFsdWUiOiIifSx7Im5hbWUiOiJXaW5kb3dUaXRsZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiUm9sZSIsInZhbHVlIjoiQ2xpZW50In0seyJuYW1lIjoiUGF0aCIsInZhbHVlIjoiMjM5fDF8MXwxfDN8LTF8MXwtMXwxfDF8MXwtMXwxfDF8MSJ9LHsibmFtZSI6IkluZGV4IiwidmFsdWUiOiIwIn0seyJuYW1lIjoiTGVmdCIsInZhbHVlIjoiMTg3NyJ9LHsibmFtZSI6IlRvcCIsInZhbHVlIjoiMTU3In0seyJuYW1lIjoiV2lkdGgiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJIZWlnaHQiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJDbGlja1giLCJ2YWx1ZSI6IjEyIn0seyJuYW1lIjoiQ2xpY2tZIiwidmFsdWUiOiIxMiJ9LHsibmFtZSI6IkRlc2NyaXB0aW9uIiwidmFsdWUiOiIifSx7Im5hbWUiOiJTdGF0ZXMiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkRlZmF1bHRBY3Rpb24iLCJ2YWx1ZSI6IiJ9XSwiaXNMaW5rZWQiOmZhbHNlfSwib2JqUGFyZW50IjpudWxsLCJvYmpJdGVtIjpudWxsLCJjaGlsZHJlbiI6W10sIml0ZW1zIjpbXSwic2VhcmNoQ3JpdGVyaWEiOls3LDYxLDgwXSwiZXJyb3IiOm51bGwsImJyb3dzZXJGcmFtZXdvcmsiOiJ1bmRlZmluZWQiLCJjYXB0dXJlVmVyc2lvbiI6NDEwMCwiaXNDZWZXaW5Gb3Jtc0FwcGxpY2F0aW9uIjpmYWxzZSwiYWR2YW5jZVByb3BlcnRpZXMiOnsiYW5jZXN0b3JFbGVtZW50IjoiIiwiY3NzUGF0aCI6IiIsImFkdmFuY2VYcGF0aCI6IiIsInByZWNlZGluZ1RleHQiOiIiLCJhbmNob3JUZXh0IjoiIn19",
+                      "controlType": "CLIENT",
+                      "technologyType": "HTML",
+                      "criteria": {
+                        "HTML Tag": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "svg",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "UniqueID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "646ea905-682f-4eb4-9ac8-6e2404c8d6ff",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "WindowTitle": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "innerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "<g fill-rule=\"evenodd\" transform=\"translate(-448 -544)\"><path fill-rule=\"nonzero\" d=\"M452.707 549.293a1 1 0 0 0-1.414 1.414l4 4a1 1 0 0 0 1.414 0l4-4a1 1 0 0 0-1.414-1.414L456 552.586l-3.293-3.293z\"></path></g>",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1877",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Description": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "DOMXPath": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "/html/body/div[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[1]/span[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/svg[1]",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Parent": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "ClickY": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "12",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "ClickX": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "12",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Index": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "outerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "<svg viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"currentColor\" class=\"x14rh7hd x1lliihq x1tzjh5l x1k90msu x2h7rmj x1qfuztq\" style=\"--x-color: var(--primary-icon);\"><g fill-rule=\"evenodd\" transform=\"translate(-448 -544)\"><path fill-rule=\"nonzero\" d=\"M452.707 549.293a1 1 0 0 0-1.414 1.414l4 4a1 1 0 0 0 1.414 0l4-4a1 1 0 0 0-1.414-1.414L456 552.586l-3.293-3.293z\"></path></g></svg>",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "[object SVGAnimatedString]",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML FrameName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML HasFrame": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "false",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "States": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Type": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML FramePath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "FrameDOMXPath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML InnerText": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Alt": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Href": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML SourceIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "ItemName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Title": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Path": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "239|1|1|1|3|-1|1|-1|1|1|1|-1|1|1|1",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML TagIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "13",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Role": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Client",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "157",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "DefaultAction": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "ItemValue": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML ClassId": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "HTML FrameSrc": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "https://www.facebook.com/",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "IsVisible": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "true",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        },
+                        "CSS Selector": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "div#mount_0_0_b4>div>div>div>div:nth-of-type(2)>div:nth-of-type(5)>div>span>div>div>div>div:nth-of-type(2)>div>div>svg",
+                            "list": [],
+                            "dictionary": [],
+                            "properties": [],
+                            "variableMapFilter": [],
+                            "variableMapNames": []
+                          }
+                        }
+                      },
+                      "capture": {
+                        "thumbnailMetadataPath": "62a34a08-72cf-497c-8919-b61ded868c63.png",
+                        "screenshotMetadataPath": "96ecc236-3cca-4f7b-a7b2-b63f7d388057.png",
+                        "screenshotRectangle": {
+                          "x": 1877,
+                          "y": 157,
+                          "width": 0,
+                          "height": 0
+                        },
+                        "thumbnailRectangle": {
+                          "x": 0,
+                          "y": 0,
+                          "width": 0,
+                          "height": 0
+                        },
+                        "securelyRecorded": false
+                      },
+                      "browserType": "CHROME",
+                      "isElevated": false
+                    },
+                    "uiObjectWindow": {
+                      "type": "WINDOW",
+                      "expression": "$Window7$"
+                    },
+                    "properties": [],
+                    "variableMapFilter": [],
+                    "variableMapNames": []
+                  }
+                },
+                {
+                  "id": "",
+                  "name": "advancedWait",
+                  "attributes": [],
+                  "operator": "NONE",
+                  "value": {
+                    "type": "STRING",
+                    "string": "BASIC",
+                    "list": [],
+                    "dictionary": [],
+                    "properties": [],
+                    "variableMapFilter": [],
+                    "variableMapNames": []
+                  }
+                },
+                {
+                  "id": "",
+                  "name": "wait",
+                  "attributes": [],
+                  "operator": "NONE",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "15",
+                    "list": [],
+                    "dictionary": [],
+                    "properties": [],
+                    "variableMapFilter": [],
+                    "variableMapNames": []
+                  }
+                },
+                {
+                  "id": "",
+                  "name": "clientAction",
+                  "attributes": [],
+                  "operator": "NONE",
+                  "value": {
+                    "type": "STRING",
+                    "string": "CLICK",
+                    "list": [],
+                    "dictionary": [],
+                    "properties": [],
+                    "variableMapFilter": [],
+                    "variableMapNames": []
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "2cc1753c-0467-4a95-95f0-ebc3a62e5774",
+              "commandName": "capture",
+              "packageName": "Recorder",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "uiObject",
+                  "value": {
+                    "type": "UIOBJECT",
+                    "uiObject": {
+                      "blob": "eyJvYmpOb2RlIjp7InVuaXF1ZUlEIjoiZjhlNTAzZjAtNjU1OS00Y2IyLTlhYTYtYjdlNGNlNjQ3YzVhIiwiaWQiOiIiLCJuYW1lIjoiIiwidmFsdWUiOiIiLCJjbGFzcyI6IiIsInBhcmVudCI6IiIsIndpbmRvd1RpdGxlIjoiIiwicGF0aCI6eyJvYmpQYXRoIjpbeyJpbmRleCI6MjIyfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjozfSx7ImluZGV4IjotMX0seyJpbmRleCI6LTF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOi0xfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjotMX0seyJpbmRleCI6MX0seyJpbmRleCI6LTF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOi0xfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfSx7ImluZGV4IjoxfV19LCJyb2xlIjo2NiwiaW5kZXgiOjAsImxlZnQiOjE2MDEsInRvcCI6Njc1LCJ3aWR0aCI6MjgwLCJoZWlnaHQiOjIwLCJjbGlja1giOjY0LCJjbGlja1kiOjEsImRlc2NyaXB0aW9uIjoiIiwic3RhdGVzIjoiIiwiZGVmYXVsdEFjdGlvbiI6IiIsInRlY2hub2xvZ3kiOnsidGVjaFR5cGUiOjYsInBsYXRmb3JtVHlwZSI6MTIsImFwcGxpY2F0aW9uVHlwZSI6MywicHJvY2Vzc0lEIjoiVEEtQ0JTLUNIUk9NRS1BR0VOVCIsIndpbkhhbmRsZSI6IiIsIm9jckVuZ2luZSI6bnVsbCwiaXNBZHZhbmNlZENhcHR1cmUiOmZhbHNlLCJpc1NpbHZlcmxpZ2h0VGVjaG5vbG9neSI6ZmFsc2V9LCJhY3Rpb25zIjpudWxsLCJwcm9wZXJ0aWVzIjpbeyJuYW1lIjoiRE9NWFBhdGgiLCJ2YWx1ZSI6Ii9odG1sL2JvZHkvZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsyXS9kaXZbNV0vZGl2WzJdL2RpdlsxXS9kaXZbMl0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzJdL2RpdlsxXS9kaXZbNV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMl0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vc3BhblsxXSJ9LHsibmFtZSI6IkNTUyBTZWxlY3RvciIsInZhbHVlIjoiaHRtbCNmYWNlYm9vaz5ib2R5PmRpdj5kaXY+ZGl2PmRpdj5kaXY6bnRoLW9mLXR5cGUoMik+ZGl2Om50aC1vZi10eXBlKDUpPmRpdjpudGgtb2YtdHlwZSgyKT5kaXY+ZGl2Om50aC1vZi10eXBlKDIpPmRpdj5kaXY+ZGl2PmRpdj5kaXY+ZGl2PmRpdj5kaXY+ZGl2PmRpdj5kaXY+ZGl2PmRpdj5kaXY+ZGl2PmRpdjpudGgtb2YtdHlwZSgyKT5kaXY+ZGl2Om50aC1vZi10eXBlKDUpPmRpdj5kaXY+ZGl2PmRpdj5kaXY+ZGl2Om50aC1vZi10eXBlKDIpPmRpdj5kaXY+ZGl2PnNwYW4ifSx7Im5hbWUiOiJIVE1MIElEIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIE5hbWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgQWx0IiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFRhZyIsInZhbHVlIjoiU1BBTiJ9LHsibmFtZSI6IkhUTUwgQ2xhc3MiLCJ2YWx1ZSI6IngxOTNpcTV3IHhldXVnbGkgeDEzZmFxYmUgeDF2dmticyB4MXhtdnQwOSB4MWxsaWlocSB4MXM5Mjh3diB4aGtlenNvIHgxZ21yNTN4IHgxY3BqbTdpIHgxZmdhcnR5IHgxOTQzaDZ4IHh1ZHFuMTIgeDN4N2E1bSB4NnByeHhmIHh2cTh6ZW4geGs1MHlzbiB4enNmMDJ1IHgxeWM0NTNoIn0seyJuYW1lIjoiSFRNTCBJbm5lclRleHQiLCJ2YWx1ZSI6IkxvZyBvdXQifSx7Im5hbWUiOiJIVE1MIFNvdXJjZUluZGV4IiwidmFsdWUiOiIwIn0seyJuYW1lIjoiSFRNTCBIcmVmIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFR5cGUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgVmFsdWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgQ2xhc3NJZCIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBUaXRsZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBIZWlnaHQiLCJ2YWx1ZSI6IjIwIn0seyJuYW1lIjoiSFRNTCBXaWR0aCIsInZhbHVlIjoiMjgwIn0seyJuYW1lIjoiSFRNTCBUYWdJbmRleCIsInZhbHVlIjoiMjYzIn0seyJuYW1lIjoiSFRNTCBUb3AiLCJ2YWx1ZSI6IjQ5OSJ9LHsibmFtZSI6IkhUTUwgTGVmdCIsInZhbHVlIjoiMTc2NSJ9LHsibmFtZSI6IkhUTUwgSGFzRnJhbWUiLCJ2YWx1ZSI6ImZhbHNlIn0seyJuYW1lIjoiSFRNTCBGcmFtZVNyYyIsInZhbHVlIjoiaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tLyJ9LHsibmFtZSI6IkhUTUwgRnJhbWVOYW1lIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIEZyYW1lUGF0aCIsInZhbHVlIjoiIn0seyJuYW1lIjoiRnJhbWVET01YUGF0aCIsInZhbHVlIjoiIn0seyJuYW1lIjoiaW5uZXJIVE1MIiwidmFsdWUiOiJMb2cgb3V0In0seyJuYW1lIjoib3V0ZXJIVE1MIiwidmFsdWUiOiI8c3BhbiBjbGFzcz1cIngxOTNpcTV3IHhldXVnbGkgeDEzZmFxYmUgeDF2dmticyB4MXhtdnQwOSB4MWxsaWlocSB4MXM5Mjh3diB4aGtlenNvIHgxZ21yNTN4IHgxY3BqbTdpIHgxZmdhcnR5IHgxOTQzaDZ4IHh1ZHFuMTIgeDN4N2E1bSB4NnByeHhmIHh2cTh6ZW4geGs1MHlzbiB4enNmMDJ1IHgxeWM0NTNoXCIgZGlyPVwiYXV0b1wiPkxvZyBvdXQ8L3NwYW4+In0seyJuYW1lIjoiSXNWaXNpYmxlIiwidmFsdWUiOiJ0cnVlIn1dLCJhdHRyaWJ1dGVzIjpbeyJuYW1lIjoiVW5pcXVlSUQiLCJ2YWx1ZSI6ImY4ZTUwM2YwLTY1NTktNGNiMi05YWE2LWI3ZTRjZTY0N2M1YSJ9LHsibmFtZSI6IklEIiwidmFsdWUiOiIifSx7Im5hbWUiOiJOYW1lIiwidmFsdWUiOiIifSx7Im5hbWUiOiJWYWx1ZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiQ2xhc3MiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IlBhcmVudCIsInZhbHVlIjoiIn0seyJuYW1lIjoiV2luZG93VGl0bGUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IlJvbGUiLCJ2YWx1ZSI6IlN0YXRpY1RleHQifSx7Im5hbWUiOiJQYXRoIiwidmFsdWUiOiIyMjJ8MXwxfDF8M3wtMXwtMXwxfC0xfDF8MXwxfDF8MXwxfDF8MXwxfDF8MXwxfDF8MXwxfC0xfDF8LTF8MXwxfDF8MXwxfC0xfDF8MXwxfDEifSx7Im5hbWUiOiJJbmRleCIsInZhbHVlIjoiMCJ9LHsibmFtZSI6IkxlZnQiLCJ2YWx1ZSI6IjE2MDEifSx7Im5hbWUiOiJUb3AiLCJ2YWx1ZSI6IjY3NSJ9LHsibmFtZSI6IldpZHRoIiwidmFsdWUiOiIyODAifSx7Im5hbWUiOiJIZWlnaHQiLCJ2YWx1ZSI6IjIwIn0seyJuYW1lIjoiQ2xpY2tYIiwidmFsdWUiOiI2NCJ9LHsibmFtZSI6IkNsaWNrWSIsInZhbHVlIjoiMSJ9LHsibmFtZSI6IkRlc2NyaXB0aW9uIiwidmFsdWUiOiIifSx7Im5hbWUiOiJTdGF0ZXMiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkRlZmF1bHRBY3Rpb24iLCJ2YWx1ZSI6IiJ9XSwiaXNMaW5rZWQiOmZhbHNlfSwib2JqUGFyZW50IjpudWxsLCJvYmpJdGVtIjpudWxsLCJjaGlsZHJlbiI6W10sIml0ZW1zIjpbXSwic2VhcmNoQ3JpdGVyaWEiOls3LDYxLDgwXSwiZXJyb3IiOm51bGwsImJyb3dzZXJGcmFtZXdvcmsiOiJ1bmRlZmluZWQiLCJjYXB0dXJlVmVyc2lvbiI6NDEwMCwiaXNDZWZXaW5Gb3Jtc0FwcGxpY2F0aW9uIjpmYWxzZSwiYWR2YW5jZVByb3BlcnRpZXMiOnsiYW5jZXN0b3JFbGVtZW50IjoiPGRpdj48ZGl2PjxkaXY+PGRpdj48ZGl2PjxkaXY+PGRpdj48ZGl2PjxpPjwvaT48L2Rpdj48L2Rpdj48ZGl2PjxkaXY+PGRpdj48ZGl2PjxzcGFuPjwvc3Bhbj48L2Rpdj48ZGl2PjxzcGFuPjxzcGFuPjwvc3Bhbj48L3NwYW4+PC9kaXY+PC9kaXY+PC9kaXY+PC9kaXY+PC9kaXY+PC9kaXY+PGRpdj48L2Rpdj48L2Rpdj48L2Rpdj48L2Rpdj48L2Rpdj4iLCJjc3NQYXRoIjoiW10iLCJhZHZhbmNlWHBhdGgiOiJbXCIvL2RpdltAaWQ9J21vdW50XzBfMF8xNCddL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsyXS9kaXZbNV0vZGl2WzJdL2RpdlsxXS9kaXZbMl0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzJdL2RpdlsxXS9kaXZbNV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMl0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vc3BhblsxXVwiXSIsInByZWNlZGluZ1RleHQiOiJDVFJMIEIiLCJhbmNob3JUZXh0IjoiIn19",
+                      "controlType": "LABEL",
+                      "technologyType": "HTML",
+                      "browserType": "CHROME",
+                      "criteria": {
+                        "HTML Tag": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "SPAN"
+                          }
+                        },
+                        "UniqueID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "f8e503f0-6559-4cb2-9aa6-b7e4ce647c5a"
+                          }
+                        },
+                        "WindowTitle": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "innerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Log out"
+                          }
+                        },
+                        "Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1601"
+                          }
+                        },
+                        "Description": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "DOMXPath": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "/html/body/div[1]/div[1]/div[1]/div[1]/div[2]/div[5]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/span[1]"
+                          }
+                        },
+                        "HTML Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "499"
+                          }
+                        },
+                        "HTML Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1765"
+                          }
+                        },
+                        "Parent": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ClickY": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1"
+                          }
+                        },
+                        "HTML ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ClickX": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "64"
+                          }
+                        },
+                        "Index": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "outerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen xk50ysn xzsf02u x1yc453h\" dir=\"auto\">Log out</span>"
+                          }
+                        },
+                        "HTML Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen xk50ysn xzsf02u x1yc453h"
+                          }
+                        },
+                        "HTML FrameName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML HasFrame": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "false"
+                          }
+                        },
+                        "Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "States": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Type": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FramePath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "FrameDOMXPath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML InnerText": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Log out"
+                          }
+                        },
+                        "HTML Alt": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Href": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML SourceIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "ItemName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "20"
+                          }
+                        },
+                        "ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "280"
+                          }
+                        },
+                        "HTML Title": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Path": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "222|1|1|1|3|-1|-1|1|-1|1|1|1|1|1|1|1|1|1|1|1|1|1|1|1|-1|1|-1|1|1|1|1|1|-1|1|1|1|1"
+                          }
+                        },
+                        "HTML Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "20"
+                          }
+                        },
+                        "HTML Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML TagIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "263"
+                          }
+                        },
+                        "Role": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "StaticText"
+                          }
+                        },
+                        "Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "675"
+                          }
+                        },
+                        "DefaultAction": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ItemValue": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML ClassId": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "280"
+                          }
+                        },
+                        "Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FrameSrc": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "https://www.facebook.com/"
+                          }
+                        },
+                        "IsVisible": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "true"
+                          }
+                        },
+                        "CSS Selector": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "html#facebook>body>div>div>div>div>div:nth-of-type(2)>div:nth-of-type(5)>div:nth-of-type(2)>div>div:nth-of-type(2)>div>div>div>div>div>div>div>div>div>div>div>div>div>div>div>div:nth-of-type(2)>div>div:nth-of-type(5)>div>div>div>div>div>div:nth-of-type(2)>div>div>div>span"
+                          }
+                        }
+                      },
+                      "isElevated": false,
+                      "capture": {
+                        "thumbnailMetadataPath": "ae525ec0-d323-494e-907c-336e9106022b.png",
+                        "screenshotMetadataPath": "a78ef3dd-f54e-4240-b7f8-0b96299ec7e4.png",
+                        "screenshotRectangle": {
+                          "x": 1601,
+                          "y": 675,
+                          "width": 280,
+                          "height": 20
+                        },
+                        "thumbnailRectangle": {
+                          "x": 0,
+                          "y": 0,
+                          "width": 280,
+                          "height": 20
+                        },
+                        "securelyRecorded": false
+                      }
+                    },
+                    "uiObjectWindow": {
+                      "type": "WINDOW",
+                      "expression": "$Window5$"
+                    }
+                  }
+                },
+                {
+                  "name": "labelAction",
+                  "value": {
+                    "type": "STRING",
+                    "string": "LEFTCLICK"
+                  }
+                },
+                {
+                  "name": "advancedWait",
+                  "value": {
+                    "type": "STRING",
+                    "string": "BASIC"
+                  }
+                },
+                {
+                  "name": "wait",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "a0c23a97-a5f1-4fcf-b02d-987990773435",
+              "commandName": "capture",
+              "packageName": "Recorder",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "uiObject",
+                  "value": {
+                    "type": "UIOBJECT",
+                    "uiObject": {
+                      "blob": "eyJvYmpOb2RlIjp7InVuaXF1ZUlEIjoiNmVjZDIxNDItNDUzZC00ZTcxLTk3ODAtNGMwYjBiZjIzNTgxIiwiaWQiOiIiLCJuYW1lIjoiIiwidmFsdWUiOiIiLCJjbGFzcyI6IiIsInBhcmVudCI6IiIsIndpbmRvd1RpdGxlIjoiIiwicGF0aCI6eyJvYmpQYXRoIjpbeyJpbmRleCI6Mn0seyJpbmRleCI6MX0seyJpbmRleCI6MX0seyJpbmRleCI6MX0seyJpbmRleCI6MX0seyJpbmRleCI6MX0seyJpbmRleCI6MX0seyJpbmRleCI6LTF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjF9LHsiaW5kZXgiOjJ9XX0sInJvbGUiOjMxLCJpbmRleCI6MCwibGVmdCI6NDY2LCJ0b3AiOjM3MSwid2lkdGgiOjE2LCJoZWlnaHQiOjE2LCJjbGlja1giOjE1LCJjbGlja1kiOjE1LCJkZXNjcmlwdGlvbiI6IiIsInN0YXRlcyI6IiIsImRlZmF1bHRBY3Rpb24iOiIiLCJ0ZWNobm9sb2d5Ijp7InRlY2hUeXBlIjo2LCJwbGF0Zm9ybVR5cGUiOjEyLCJhcHBsaWNhdGlvblR5cGUiOjMsInByb2Nlc3NJRCI6IlRBLUNCUy1DSFJPTUUtQUdFTlQiLCJ3aW5IYW5kbGUiOiIiLCJvY3JFbmdpbmUiOm51bGwsImlzQWR2YW5jZWRDYXB0dXJlIjpmYWxzZSwiaXNTaWx2ZXJsaWdodFRlY2hub2xvZ3kiOmZhbHNlfSwiYWN0aW9ucyI6bnVsbCwicHJvcGVydGllcyI6W3sibmFtZSI6IkRPTVhQYXRoIiwidmFsdWUiOiIvL2RpdltAaWQ9J2NvbnRlbnQnXS9kaXZbMV0vZGl2WzFdL2RpdlsxXS9kaXZbMV0vZGl2WzRdL2RpdlsxXS9kaXZbMV0vZGl2WzFdL2FbMl0ifSx7Im5hbWUiOiJDU1MgU2VsZWN0b3IiLCJ2YWx1ZSI6ImEjanNfMSJ9LHsibmFtZSI6IkhUTUwgSUQiLCJ2YWx1ZSI6ImpzXzEifSx7Im5hbWUiOiJIVE1MIE5hbWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgQWx0IiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFRhZyIsInZhbHVlIjoiQSJ9LHsibmFtZSI6IkhUTUwgQ2xhc3MiLCJ2YWx1ZSI6Il80MmZ0IF8yZDRnIF90N2IifSx7Im5hbWUiOiJIVE1MIElubmVyVGV4dCIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBTb3VyY2VJbmRleCIsInZhbHVlIjoiMCJ9LHsibmFtZSI6IkhUTUwgSHJlZiIsInZhbHVlIjoiaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tLz9zdHlwZT1sbyZmbG89MSZkZW9pYT0xJmpsb3U9QWZqQ2dreEtGZjBQTGhXZXd5RkV0bXpRVHI2TEJoNFBWaWFtTjFsemRJRHM0VURpTFNDWEdoUE41SzNEN1dkR25NZnZiZ19vb2NMZmVCV1kxRjhrNXRqZTdqaUlnTWxMT0l2MFNueWJJOTdqLUEmc211aD01MDc2MiZsaD1BY19Ud3cxWVVubVNBMW1uM3FJIyJ9LHsibmFtZSI6IkhUTUwgVHlwZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBWYWx1ZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBDbGFzc0lkIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFRpdGxlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIEhlaWdodCIsInZhbHVlIjoiMTYifSx7Im5hbWUiOiJIVE1MIFdpZHRoIiwidmFsdWUiOiIxNiJ9LHsibmFtZSI6IkhUTUwgVGFnSW5kZXgiLCJ2YWx1ZSI6IjIifSx7Im5hbWUiOiJIVE1MIFRvcCIsInZhbHVlIjoiMjUwIn0seyJuYW1lIjoiSFRNTCBMZWZ0IiwidmFsdWUiOiI0NjcifSx7Im5hbWUiOiJIVE1MIEhhc0ZyYW1lIiwidmFsdWUiOiJmYWxzZSJ9LHsibmFtZSI6IkhUTUwgRnJhbWVTcmMiLCJ2YWx1ZSI6Imh0dHBzOi8vd3d3LmZhY2Vib29rLmNvbS8/c3R5cGU9bG8mZmxvPTEmZGVvaWE9MSZqbG91PUFmakNna3hLRmYwUExoV2V3eUZFdG16UVRyNkxCaDRQVmlhbU4xbHpkSURzNFVEaUxTQ1hHaFBONUszRDdXZEduTWZ2Ymdfb29jTGZlQldZMUY4azV0amU3amlJZ01sTE9JdjBTbnliSTk3ai1BJnNtdWg9NTA3NjImbGg9QWNfVHd3MVlVbm1TQTFtbjNxSSJ9LHsibmFtZSI6IkhUTUwgRnJhbWVOYW1lIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIEZyYW1lUGF0aCIsInZhbHVlIjoiIn0seyJuYW1lIjoiRnJhbWVET01YUGF0aCIsInZhbHVlIjoiIn0seyJuYW1lIjoiaW5uZXJIVE1MIiwidmFsdWUiOiIifSx7Im5hbWUiOiJvdXRlckhUTUwiLCJ2YWx1ZSI6IjxhIHJvbGU9XCJidXR0b25cIiBjbGFzcz1cIl80MmZ0IF8yZDRnIF90N2JcIiBhamF4aWZ5PVwiL2xvZ2luL2RldmljZS1iYXNlZC9hc3luYy9yZW1vdmUvP2N1aWQ9QVloZ0hhdzBiOTRYNnFub2JVMktkcnZtZTR0bU1YeEZ0eldhdU5TLTlxSVk2RTF1UGJYRW8zR1htUjdEWkJQaURTYzA4SzRGd2JiTUZoSlh1OHNoSG1YSUc4VnA4eFk0eGJIbkg0dnE1aGdzSmNjSGU0U25Ia2VfNzVjcDBCUXRMc2RzS3p1X3ZheEFhbFZ3TTg1MGcteVI3UGRXQ1dYWTNmM3J5Wi01R0lfN3hRJmZsb3c9d3d3X2RibF9zZWxlY3Rvcl9yZW1vdmVcIiBocmVmPVwiI1wiIHJlbD1cImFzeW5jLXBvc3RcIiBkYXRhLWhvdmVyPVwidG9vbHRpcFwiIGRhdGEtdG9vbHRpcC1jb250ZW50PVwiUmVtb3ZlIGFjY291bnQgZnJvbSB0aGlzIHBhZ2VcIiBpZD1cImpzXzFcIiBhcmlhLWRlc2NyaWJlZGJ5PVwianNfMFwiPjwvYT4ifSx7Im5hbWUiOiJJc1Zpc2libGUiLCJ2YWx1ZSI6InRydWUifV0sImF0dHJpYnV0ZXMiOlt7Im5hbWUiOiJVbmlxdWVJRCIsInZhbHVlIjoiNmVjZDIxNDItNDUzZC00ZTcxLTk3ODAtNGMwYjBiZjIzNTgxIn0seyJuYW1lIjoiSUQiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6Ik5hbWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IlZhbHVlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJDbGFzcyIsInZhbHVlIjoiIn0seyJuYW1lIjoiUGFyZW50IiwidmFsdWUiOiIifSx7Im5hbWUiOiJXaW5kb3dUaXRsZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiUm9sZSIsInZhbHVlIjoiTGluayJ9LHsibmFtZSI6IlBhdGgiLCJ2YWx1ZSI6IjJ8MXwxfDF8MXwxfDF8LTF8MXwxfDF8MiJ9LHsibmFtZSI6IkluZGV4IiwidmFsdWUiOiIwIn0seyJuYW1lIjoiTGVmdCIsInZhbHVlIjoiNDY2In0seyJuYW1lIjoiVG9wIiwidmFsdWUiOiIzNzEifSx7Im5hbWUiOiJXaWR0aCIsInZhbHVlIjoiMTYifSx7Im5hbWUiOiJIZWlnaHQiLCJ2YWx1ZSI6IjE2In0seyJuYW1lIjoiQ2xpY2tYIiwidmFsdWUiOiIxNSJ9LHsibmFtZSI6IkNsaWNrWSIsInZhbHVlIjoiMTUifSx7Im5hbWUiOiJEZXNjcmlwdGlvbiIsInZhbHVlIjoiIn0seyJuYW1lIjoiU3RhdGVzIiwidmFsdWUiOiIifSx7Im5hbWUiOiJEZWZhdWx0QWN0aW9uIiwidmFsdWUiOiIifV0sImlzTGlua2VkIjpmYWxzZX0sIm9ialBhcmVudCI6bnVsbCwib2JqSXRlbSI6bnVsbCwiY2hpbGRyZW4iOltdLCJpdGVtcyI6W10sInNlYXJjaENyaXRlcmlhIjpbNyw2MSw1OCw2NSw4MF0sImVycm9yIjpudWxsLCJicm93c2VyRnJhbWV3b3JrIjoidW5kZWZpbmVkIiwiY2FwdHVyZVZlcnNpb24iOjQxMDAsImlzQ2VmV2luRm9ybXNBcHBsaWNhdGlvbiI6ZmFsc2UsImFkdmFuY2VQcm9wZXJ0aWVzIjp7ImFuY2VzdG9yRWxlbWVudCI6IjxkaXY+PGE+PGltZz48ZGl2PjwvZGl2PjwvYT48YT48L2E+PHNwYW4+PC9zcGFuPjwvZGl2PiIsImNzc1BhdGgiOiJbXSIsImFkdmFuY2VYcGF0aCI6IltcIigvL2RpdltAaWQ9J3VfMF8yX1JvJ10vL2EpWzJdXCIsXCIoLy9kaXZbQGNsYXNzPSd1aUNvbnRleHR1YWxMYXllclBhcmVudCBfY3NpJ10vL2EpWzJdXCIsXCIoLy9kaXZbQGRhdGEtdXNlcmlkPScxMDAwMDQwODI3Mzc3MDMnXS8vYSlbMl1cIixcIi8vYVtAdGl0bGU9J1NhbmdhbWVzaCBHdXB0YSddL2ZvbGxvd2luZy1zaWJsaW5nOjphWzFdXCIsXCIvL2FbQGNsYXNzPSdfMWdiZCddL2ZvbGxvd2luZy1zaWJsaW5nOjphWzFdXCIsXCIvL2FbQGRhdGEtb25jbGljaz0nW3tcXFwibW9kXFxcIjpcXFwiQ0FBTGVnYWN5TG9nZ2luZ1V0aWxzXFxcIixcXFwibWV0aFxcXCI6XFxcImF0dGFjaEFZTUhMb2dpbk9uQ2xpY2tMaXN0ZW5lclxcXCIsXFxcImFcXFwiOltcXFwiZGJsX3B3X2xvZ2luXFxcIixcXFwiQVloc21HZUJyZ3JKMnNWZE5ZTW9zNlZpMC1YT1YyOTFBSC1OVS1uM2VydzQ2Nl9DZWpVTnhzeFBFV2ZaMEZYVnR0ZUo2dTdWa29XQWJ5dGFZelFCZUc3Zkx3VUU2T2dSeHVhdWxtMUJyODdBdVlBTlltS3R6elR0RVZJVGNhZV91QUREMEFtTldTejA0ZGdkczRCamRiR2JyeHhhSk1wbDZDeFd3NGFFS0kzLWdVNWpUem9tUnFPZlE3Z1NwNERHZmp6Z1d1bERmZnpWaEZ5MmxOU0FJTlJTWGwwYmVQa0lrcWI0VmdBZHdHa2dXQXxmZXRhYXltaFxcXCJdfV0nXS9mb2xsb3dpbmctc2libGluZzo6YVsxXVwiLFwiLy9hW0BpZD0ndV8wXzNfRDQnXS9mb2xsb3dpbmctc2libGluZzo6YVsxXVwiLFwiLy9hW0Byb2xlPSdidXR0b24nXVwiLFwiLy9hW2NvbnRhaW5zKEBjbGFzcywnXzQyZnQgXzJkNGcnKV1cIixcIi8vYVtAYWpheGlmeT0nL2xvZ2luL2RldmljZS1iYXNlZC9hc3luYy9yZW1vdmUvP2N1aWQ9QVloZ0hhdzBiOTRYNnFub2JVMktkcnZtZTR0bU1YeEZ0eldhdU5TLTlxSVk2RTF1UGJYRW8zR1htUjdEWkJQaURTYzA4SzRGd2JiTUZoSlh1OHNoSG1YSUc4VnA4eFk0eGJIbkg0dnE1aGdzSmNjSGU0U25Ia2VfNzVjcDBCUXRMc2RzS3p1X3ZheEFhbFZ3TTg1MGcteVI3UGRXQ1dYWTNmM3J5Wi01R0lfN3hRJmZsb3c9d3d3X2RibF9zZWxlY3Rvcl9yZW1vdmUnXVwiLFwiLy9hW0BocmVmPScjJ11cIixcIi8vYVtAZGF0YS1ob3Zlcj0ndG9vbHRpcCddXCIsXCIvL2FbQGRhdGEtdG9vbHRpcC1jb250ZW50PSdSZW1vdmUgYWNjb3VudCBmcm9tIHRoaXMgcGFnZSddXCIsXCIvL2FbQGlkPSdqc18xJ11cIixcImpzXzFcIl0iLCJwcmVjZWRpbmdUZXh0IjoiU2FuZ2FtZXNoIiwiYW5jaG9yVGV4dCI6IiJ9fQ==",
+                      "controlType": "LINK",
+                      "technologyType": "HTML",
+                      "browserType": "CHROME",
+                      "criteria": {
+                        "HTML Tag": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "A"
+                          }
+                        },
+                        "UniqueID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "6ecd2142-453d-4e71-9780-4c0b0bf23581"
+                          }
+                        },
+                        "WindowTitle": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "innerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "466"
+                          }
+                        },
+                        "Description": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "DOMXPath": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "//div[@id='content']/div[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/div[1]/a[2]"
+                          }
+                        },
+                        "HTML Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "250"
+                          }
+                        },
+                        "HTML Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "467"
+                          }
+                        },
+                        "Parent": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ClickY": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "15"
+                          }
+                        },
+                        "HTML ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "js_1"
+                          }
+                        },
+                        "ClickX": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "15"
+                          }
+                        },
+                        "Index": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "outerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "<a role=\"button\" class=\"_42ft _2d4g _t7b\" ajaxify=\"/login/device-based/async/remove/?cuid=AYhgHaw0b94X6qnobU2Kdrvme4tmMXxFtzWauNS-9qIY6E1uPbXEo3GXmR7DZBPiDSc08K4FwbbMFhJXu8shHmXIG8Vp8xY4xbHnH4vq5hgsJccHe4SnHke_75cp0BQtLsdsKzu_vaxAalVwM850g-yR7PdWCWXY3f3ryZ-5GI_7xQ&flow=www_dbl_selector_remove\" href=\"#\" rel=\"async-post\" data-hover=\"tooltip\" data-tooltip-content=\"Remove account from this page\" id=\"js_1\" aria-describedby=\"js_0\"></a>"
+                          }
+                        },
+                        "HTML Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "_42ft _2d4g _t7b"
+                          }
+                        },
+                        "HTML FrameName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML HasFrame": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "false"
+                          }
+                        },
+                        "Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "States": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Type": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FramePath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "FrameDOMXPath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML InnerText": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Href": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "https://www.facebook.com/?stype=lo&flo=1&deoia=1&jlou=AfjCgkxKFf0PLhWewyFEtmzQTr6LBh4PViamN1lzdIDs4UDiLSCXGhPN5K3D7WdGnMfvbg_oocLfeBWY1F8k5tje7jiIgMlLOIv0SnybI97j-A&smuh=50762&lh=Ac_Tww1YUnmSA1mn3qI#"
+                          }
+                        },
+                        "HTML Alt": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML SourceIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "ItemName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "16"
+                          }
+                        },
+                        "ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "16"
+                          }
+                        },
+                        "HTML Title": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Path": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "2|1|1|1|1|1|1|-1|1|1|1|2"
+                          }
+                        },
+                        "HTML Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "16"
+                          }
+                        },
+                        "HTML Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML TagIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "2"
+                          }
+                        },
+                        "Role": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Link"
+                          }
+                        },
+                        "Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "371"
+                          }
+                        },
+                        "DefaultAction": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ItemValue": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML ClassId": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "16"
+                          }
+                        },
+                        "Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FrameSrc": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "https://www.facebook.com/?stype=lo&flo=1&deoia=1&jlou=AfjCgkxKFf0PLhWewyFEtmzQTr6LBh4PViamN1lzdIDs4UDiLSCXGhPN5K3D7WdGnMfvbg_oocLfeBWY1F8k5tje7jiIgMlLOIv0SnybI97j-A&smuh=50762&lh=Ac_Tww1YUnmSA1mn3qI"
+                          }
+                        },
+                        "IsVisible": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "true"
+                          }
+                        },
+                        "CSS Selector": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "a#js_1"
+                          }
+                        }
+                      },
+                      "isElevated": false,
+                      "capture": {
+                        "thumbnailMetadataPath": "9c830840-a506-4d48-9891-978b033a2b2a.png",
+                        "screenshotMetadataPath": "ea237339-6057-4f71-89c6-4f809c195591.png",
+                        "screenshotRectangle": {
+                          "x": 466,
+                          "y": 371,
+                          "width": 16,
+                          "height": 16
+                        },
+                        "thumbnailRectangle": {
+                          "x": 0,
+                          "y": 0,
+                          "width": 16,
+                          "height": 16
+                        },
+                        "securelyRecorded": false
+                      }
+                    },
+                    "uiObjectWindow": {
+                      "type": "WINDOW",
+                      "expression": "$Window6$"
+                    }
+                  }
+                },
+                {
+                  "name": "linkAction",
+                  "value": {
+                    "type": "STRING",
+                    "string": "CLICK"
+                  }
+                },
+                {
+                  "name": "runInBackground",
+                  "value": {
+                    "type": "BOOLEAN",
+                    "boolean": false
+                  }
+                },
+                {
+                  "name": "advancedWait",
+                  "value": {
+                    "type": "STRING",
+                    "string": "BASIC"
+                  }
+                },
+                {
+                  "name": "wait",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "15"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "f73228b2-9af1-46e6-b1cb-918a01ff0096",
+              "commandName": "messageBox",
+              "packageName": "MessageBox",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "title",
+                  "value": {
+                    "type": "STRING",
+                    "string": "Automation Anywhere Enterprise Client"
+                  }
+                },
+                {
+                  "name": "content",
+                  "value": {
+                    "type": "STRING",
+                    "string": "Facebook logged out and account deleted"
+                  }
+                },
+                {
+                  "name": "scrollLines",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "30"
+                  }
+                },
+                {
+                  "name": "closeMsgBox",
+                  "value": {
+                    "type": "BOOLEAN",
+                    "boolean": true
+                  }
+                },
+                {
+                  "name": "timeOut",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "3"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "d081209f-dbbc-4de2-865a-70a8fcc36eec",
+              "commandName": "close",
+              "packageName": "Browser",
+              "disabled": true,
+              "attributes": [
+                {
+                  "name": "whatToClose",
+                  "value": {
+                    "type": "STRING",
+                    "string": "Window"
+                  }
+                },
+                {
+                  "name": "tabWindowValue",
+                  "value": {
+                    "type": "WINDOW",
+                    "expression": "$Browser1$"
+                  }
+                },
+                {
+                  "name": "timeoutValue",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "240"
+                  }
+                },
+                {
+                  "name": "version",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "3810"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "e3f534e6-bfa3-4870-bb0e-09d43eb78576",
+              "commandName": "runApp",
+              "packageName": "Application",
+              "disabled": true,
+              "attributes": [
+                {
+                  "name": "filePath",
+                  "value": {
+                    "type": "FILE",
+                    "string": "file://taskkill.exe"
+                  }
+                },
+                {
+                  "name": "startInPath",
+                  "value": {
+                    "type": "STRING",
+                    "string": ""
+                  }
+                },
+                {
+                  "name": "parameters",
+                  "value": {
+                    "type": "STRING",
+                    "string": "/f /im chrome.exe"
+                  }
+                }
+              ]
+            }
+          ],
+          "branches": [],
+          "disabled": false,
+          "attributes": [
+            {
+              "attributes": [
+                {
+                  "name": "window",
+                  "value": {
+                    "type": "WINDOW",
+                    "expression": "$Browser1$"
+                  }
+                },
+                {
+                  "name": "waitTimeout",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "10"
+                  }
+                }
+              ],
+              "name": "condition",
+              "value": {
+                "type": "CONDITIONAL",
+                "conditionalName": "windowExists",
+                "packageName": "Window"
+              }
+            }
+          ]
+        }
+      ],
+      "disabled": false,
+      "attributes": [
+        {
+          "name": "title",
+          "value": {
+            "type": "STRING",
+            "string": "open facebook"
+          }
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "type": "NUMBER",
+      "subtype": "UNDEFINED",
+      "readOnly": false,
+      "input": false,
+      "output": false,
+      "name": "SampleNumber"
+    },
+    {
+      "type": "STRING",
+      "subtype": "UNDEFINED",
+      "readOnly": false,
+      "input": false,
+      "output": false,
+      "name": "SampleString"
+    },
+    {
+      "name": "Browser1",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "Facebook - log in or sign up",
+          "path": "",
+          "class": "Chrome_WidgetWin_",
+          "handle": "0",
+          "isChild": false,
+          "presetType": "NONE",
+          "windowType": "BROWSER_CHROME",
+          "browserTabUrl": "https://www.facebook.com/",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        }
+      }
+    },
+    {
+      "name": "strUserId",
+      "description": "sangamesh facebook userid",
+      "type": "STRING",
+      "readOnly": false,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "STRING",
+        "string": " rachuri.sangamesh@gmail.com"
+      }
+    },
+    {
+      "name": "strPwd",
+      "description": "sangamesh facebook password",
+      "type": "STRING",
+      "readOnly": false,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "STRING",
+        "string": "sangucandoit"
+      }
+    },
+    {
+      "name": "Window1",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "Facebook - log in or sign up - Google Chrome",
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "class": "Chrome_WidgetWin_1",
+          "handle": "853672",
+          "isChild": false,
+          "location": {
+            "top": -8,
+            "left": -8
+          },
+          "size": {
+            "height": 1048,
+            "width": 1936
+          },
+          "presetType": "NONE",
+          "windowType": "NATIVE",
+          "browserTabUrl": "",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        },
+        "expression": ""
+      }
+    },
+    {
+      "name": "Window2",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "(20+) Facebook - Google Chrome",
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "class": "Chrome_WidgetWin_1",
+          "handle": "853672",
+          "isChild": false,
+          "location": {
+            "top": -8,
+            "left": -8
+          },
+          "size": {
+            "height": 1048,
+            "width": 1936
+          },
+          "presetType": "NONE",
+          "windowType": "NATIVE",
+          "browserTabUrl": "",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        },
+        "expression": ""
+      }
+    },
+    {
+      "name": "Window3",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "Log into Facebook - Google Chrome",
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "class": "Chrome_WidgetWin_1",
+          "handle": "853672",
+          "isChild": false,
+          "location": {
+            "top": -8,
+            "left": -8
+          },
+          "size": {
+            "height": 1048,
+            "width": 1936
+          },
+          "presetType": "NONE",
+          "windowType": "NATIVE",
+          "browserTabUrl": "",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        },
+        "expression": ""
+      }
+    },
+    {
+      "name": "Browser2",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "Facebook - log in or sign up",
+          "path": "",
+          "class": "Chrome_WidgetWin_",
+          "handle": "0",
+          "isChild": false,
+          "presetType": "NONE",
+          "windowType": "BROWSER_EDGE",
+          "browserTabUrl": "https://www.facebook.com/",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        }
+      }
+    },
+    {
+      "name": "Window4",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "(20+) Facebook - Google Chrome",
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "class": "Chrome_WidgetWin_1",
+          "handle": "38733704",
+          "isChild": false,
+          "location": {
+            "top": -8,
+            "left": -8
+          },
+          "size": {
+            "height": 1048,
+            "width": 1936
+          },
+          "presetType": "NONE",
+          "windowType": "NATIVE",
+          "browserTabUrl": "",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        },
+        "expression": ""
+      }
+    },
+    {
+      "name": "Window5",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "Facebook - Google Chrome",
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "class": "Chrome_WidgetWin_1",
+          "handle": "38733704",
+          "isChild": false,
+          "location": {
+            "top": -8,
+            "left": -8
+          },
+          "size": {
+            "height": 1048,
+            "width": 1936
+          },
+          "presetType": "NONE",
+          "windowType": "NATIVE",
+          "browserTabUrl": "",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        },
+        "expression": ""
+      }
+    },
+    {
+      "name": "Window6",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "Facebook - log in or sign up - Google Chrome",
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "class": "Chrome_WidgetWin_1",
+          "handle": "38733704",
+          "isChild": false,
+          "location": {
+            "top": -8,
+            "left": -8
+          },
+          "size": {
+            "height": 1048,
+            "width": 1936
+          },
+          "presetType": "NONE",
+          "windowType": "NATIVE",
+          "browserTabUrl": "",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        },
+        "expression": ""
+      }
+    },
+    {
+      "name": "Window7",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "Facebook - Google Chrome",
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+          "class": "Chrome_WidgetWin_1",
+          "handle": "9242642",
+          "isChild": false,
+          "location": {
+            "top": -8,
+            "left": -8
+          },
+          "size": {
+            "height": 1048,
+            "width": 1936
+          },
+          "presetType": "NONE",
+          "windowType": "NATIVE",
+          "browserTabUrl": "",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        },
+        "expression": ""
+      }
+    }
+  ],
+  "packages": [
+    {
+      "name": "Application",
+      "version": "3.11.2",
+      "settingsAttributes": []
+    },
+    {
+      "name": "Browser",
+      "version": "4.3.0",
+      "settingsAttributes": []
+    },
+    {
+      "name": "Comment",
+      "version": "2.17.0",
+      "settingsAttributes": []
+    },
+    {
+      "name": "Delay",
+      "version": "3.10.0",
+      "settingsAttributes": []
+    },
+    {
+      "name": "If",
+      "version": "3.8.0-20241115-115929",
+      "settingsAttributes": []
+    },
+    {
+      "name": "MessageBox",
+      "version": "3.8.1",
+      "settingsAttributes": []
+    },
+    {
+      "name": "Recorder",
+      "version": "5.0.6-20250916-192206",
+      "settingsAttributes": []
+    },
+    {
+      "name": "Step",
+      "version": "2.7.0",
+      "settingsAttributes": []
+    },
+    {
+      "name": "Wait",
+      "version": "4.15.0",
+      "settingsAttributes": []
+    },
+    {
+      "name": "Window",
+      "version": "5.14.1",
+      "settingsAttributes": []
+    }
+  ],
+  "properties": {
+    "botCodeVersion": "7",
+    "improvedNumberSupport": true,
+    "timeout": "0s",
+    "automationPriority": "PRIORITY_MEDIUM",
+    "runInChildWindow": false,
+    "runInChildWindowMode": "DESKTOP"
+  },
+  "workItemTemplateName": null
+}

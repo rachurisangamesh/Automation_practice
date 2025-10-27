@@ -1,0 +1,613 @@
+{
+  "triggers": [],
+  "nodes": [
+    {
+      "uid": "b9eb677c-22c8-44b3-b906-6c2821b1c211",
+      "commandName": "step",
+      "packageName": "Step",
+      "children": [
+        {
+          "uid": "2fc33e3c-5fe5-4c63-8772-3af7498136e2",
+          "commandName": "if",
+          "packageName": "If",
+          "children": [
+            {
+              "uid": "6c3fc66f-3ecd-4d02-9ed8-0efdd22286f6",
+              "commandName": "messageBox",
+              "packageName": "MessageBox",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "title",
+                  "value": {
+                    "type": "STRING",
+                    "string": "Automation Anywhere Enterprise Client"
+                  }
+                },
+                {
+                  "name": "content",
+                  "value": {
+                    "type": "STRING",
+                    "string": "logging out of OINP portal"
+                  }
+                },
+                {
+                  "name": "scrollLines",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "5"
+                  }
+                },
+                {
+                  "name": "closeMsgBox",
+                  "value": {
+                    "type": "BOOLEAN",
+                    "boolean": true
+                  }
+                },
+                {
+                  "name": "timeOut",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "5"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "4abe6a37-2bfa-4440-b730-b402e43d1bed",
+              "commandName": "capture",
+              "packageName": "Recorder",
+              "disabled": false,
+              "attributes": [
+                {
+                  "name": "uiObject",
+                  "value": {
+                    "type": "UIOBJECT",
+                    "uiObject": {
+                      "blob": "eyJvYmpOb2RlIjp7InVuaXF1ZUlEIjoiNzZhNThhYjMtZGI4OC00MGM3LTg1Y2MtYWVkZjU2NWZkZjVlIiwiaWQiOiIiLCJuYW1lIjoiIiwidmFsdWUiOiIiLCJjbGFzcyI6IiIsInBhcmVudCI6IiIsIndpbmRvd1RpdGxlIjoiIiwicGF0aCI6eyJvYmpQYXRoIjpbeyJpbmRleCI6MX0seyJpbmRleCI6MX0seyJpbmRleCI6NH0seyJpbmRleCI6MX0seyJpbmRleCI6LTF9LHsiaW5kZXgiOi0xfSx7ImluZGV4IjoxfSx7ImluZGV4IjotMX0seyJpbmRleCI6MX1dfSwicm9sZSI6MzEsImluZGV4IjowLCJsZWZ0IjoxMzU0LCJ0b3AiOjI0Mywid2lkdGgiOjc4LCJoZWlnaHQiOjI3LCJjbGlja1giOjQyLCJjbGlja1kiOjEzLCJkZXNjcmlwdGlvbiI6IiIsInN0YXRlcyI6IiIsImRlZmF1bHRBY3Rpb24iOiIiLCJ0ZWNobm9sb2d5Ijp7InRlY2hUeXBlIjo2LCJwbGF0Zm9ybVR5cGUiOjEyLCJhcHBsaWNhdGlvblR5cGUiOjgsInByb2Nlc3NJRCI6Im1zZWRnZSIsIndpbkhhbmRsZSI6IiIsIm9jckVuZ2luZSI6bnVsbCwiaXNBZHZhbmNlZENhcHR1cmUiOmZhbHNlLCJpc1NpbHZlcmxpZ2h0VGVjaG5vbG9neSI6ZmFsc2V9LCJhY3Rpb25zIjpudWxsLCJwcm9wZXJ0aWVzIjpbeyJuYW1lIjoiRE9NWFBhdGgiLCJ2YWx1ZSI6Ii8vYVtAaWQ9J2FfbG9nb3V0J10ifSx7Im5hbWUiOiJDU1MgU2VsZWN0b3IiLCJ2YWx1ZSI6ImEjYV9sb2dvdXQifSx7Im5hbWUiOiJIVE1MIElEIiwidmFsdWUiOiJhX2xvZ291dCJ9LHsibmFtZSI6IkhUTUwgTmFtZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBBbHQiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgVGFnIiwidmFsdWUiOiJBIn0seyJuYW1lIjoiSFRNTCBDbGFzcyIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBJbm5lclRleHQiLCJ2YWx1ZSI6IkxvZ291dCJ9LHsibmFtZSI6IkhUTUwgU291cmNlSW5kZXgiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJIVE1MIEhyZWYiLCJ2YWx1ZSI6Imh0dHBzOi8vd3d3Lm9udGFyaW9pbW1pZ3JhdGlvbi5nb3Yub24uY2Evb2lucF9lbnUvZHluYW1pY2Zvcm0vbG9nb3V0U3VjY2VzcyJ9LHsibmFtZSI6IkhUTUwgVHlwZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBWYWx1ZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiSFRNTCBDbGFzc0lkIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIFRpdGxlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJIVE1MIEhlaWdodCIsInZhbHVlIjoiMjcifSx7Im5hbWUiOiJIVE1MIFdpZHRoIiwidmFsdWUiOiI3OCJ9LHsibmFtZSI6IkhUTUwgVGFnSW5kZXgiLCJ2YWx1ZSI6IjExIn0seyJuYW1lIjoiSFRNTCBUb3AiLCJ2YWx1ZSI6IjE2MSJ9LHsibmFtZSI6IkhUTUwgTGVmdCIsInZhbHVlIjoiMTM0MyJ9LHsibmFtZSI6IkhUTUwgSGFzRnJhbWUiLCJ2YWx1ZSI6ImZhbHNlIn0seyJuYW1lIjoiSFRNTCBGcmFtZVNyYyIsInZhbHVlIjoiaHR0cHM6Ly93d3cub250YXJpb2ltbWlncmF0aW9uLmdvdi5vbi5jYS9vaW5wX2luZGV4L2R5bmFtaWNmb3JtL3BucC9wc2ludGFrZT9sYW5nPWVuIn0seyJuYW1lIjoiSFRNTCBGcmFtZU5hbWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IkhUTUwgRnJhbWVQYXRoIiwidmFsdWUiOiIifSx7Im5hbWUiOiJGcmFtZURPTVhQYXRoIiwidmFsdWUiOiIifSx7Im5hbWUiOiJpbm5lckhUTUwiLCJ2YWx1ZSI6IkxvZ291dCJ9LHsibmFtZSI6Im91dGVySFRNTCIsInZhbHVlIjoiPGEgaWQ9XCJhX2xvZ291dFwiIGhyZWY9XCIvb2lucF9lbnUvZHluYW1pY2Zvcm0vbG9nb3V0U3VjY2Vzc1wiIG9uY2xpY2s9XCJyZXR1cm4gcHNMb2dvdXQoKVwiPkxvZ291dDwvYT4ifSx7Im5hbWUiOiJJc1Zpc2libGUiLCJ2YWx1ZSI6InRydWUifV0sImF0dHJpYnV0ZXMiOlt7Im5hbWUiOiJVbmlxdWVJRCIsInZhbHVlIjoiNzZhNThhYjMtZGI4OC00MGM3LTg1Y2MtYWVkZjU2NWZkZjVlIn0seyJuYW1lIjoiSUQiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6Ik5hbWUiLCJ2YWx1ZSI6IiJ9LHsibmFtZSI6IlZhbHVlIiwidmFsdWUiOiIifSx7Im5hbWUiOiJDbGFzcyIsInZhbHVlIjoiIn0seyJuYW1lIjoiUGFyZW50IiwidmFsdWUiOiIifSx7Im5hbWUiOiJXaW5kb3dUaXRsZSIsInZhbHVlIjoiIn0seyJuYW1lIjoiUm9sZSIsInZhbHVlIjoiTGluayJ9LHsibmFtZSI6IlBhdGgiLCJ2YWx1ZSI6IjF8MXw0fDF8LTF8LTF8MXwtMXwxIn0seyJuYW1lIjoiSW5kZXgiLCJ2YWx1ZSI6IjAifSx7Im5hbWUiOiJMZWZ0IiwidmFsdWUiOiIxMzU0In0seyJuYW1lIjoiVG9wIiwidmFsdWUiOiIyNDMifSx7Im5hbWUiOiJXaWR0aCIsInZhbHVlIjoiNzgifSx7Im5hbWUiOiJIZWlnaHQiLCJ2YWx1ZSI6IjI3In0seyJuYW1lIjoiQ2xpY2tYIiwidmFsdWUiOiI0MiJ9LHsibmFtZSI6IkNsaWNrWSIsInZhbHVlIjoiMTMifSx7Im5hbWUiOiJEZXNjcmlwdGlvbiIsInZhbHVlIjoiIn0seyJuYW1lIjoiU3RhdGVzIiwidmFsdWUiOiIifSx7Im5hbWUiOiJEZWZhdWx0QWN0aW9uIiwidmFsdWUiOiIifV0sImlzTGlua2VkIjpmYWxzZX0sIm9ialBhcmVudCI6bnVsbCwib2JqSXRlbSI6bnVsbCwiY2hpbGRyZW4iOltdLCJpdGVtcyI6W10sInNlYXJjaENyaXRlcmlhIjpbNyw2MSw1OCw2NSw2Myw4MF0sImVycm9yIjpudWxsLCJicm93c2VyRnJhbWV3b3JrIjoidW5kZWZpbmVkIiwiY2FwdHVyZVZlcnNpb24iOjQxMDAsImlzQ2VmV2luRm9ybXNBcHBsaWNhdGlvbiI6ZmFsc2UsImFkdmFuY2VQcm9wZXJ0aWVzIjp7ImFuY2VzdG9yRWxlbWVudCI6IjxsaT48YT48L2E+PC9saT4iLCJjc3NQYXRoIjoiW10iLCJhZHZhbmNlWHBhdGgiOiJbXCIvL2FbQGlkPSdhX2xvZ291dCddXCIsXCJhX2xvZ291dFwiLFwiLy9hW0BocmVmPScvb2lucF9lbnUvZHluYW1pY2Zvcm0vbG9nb3V0U3VjY2VzcyddXCJdIiwicHJlY2VkaW5nVGV4dCI6Ik15IE9udGFyaW8gQWNjb3VudCIsImFuY2hvclRleHQiOiIifX0=",
+                      "controlType": "LINK",
+                      "technologyType": "HTML",
+                      "browserType": "EDGE",
+                      "criteria": {
+                        "HTML Tag": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "A"
+                          }
+                        },
+                        "UniqueID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "76a58ab3-db88-40c7-85cc-aedf565fdf5e"
+                          }
+                        },
+                        "WindowTitle": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "innerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Logout"
+                          }
+                        },
+                        "Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1354"
+                          }
+                        },
+                        "Description": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "DOMXPath": {
+                          "enabled": true,
+                          "value": {
+                            "type": "STRING",
+                            "string": "//a[@id='a_logout']"
+                          }
+                        },
+                        "HTML Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "161"
+                          }
+                        },
+                        "HTML Left": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1343"
+                          }
+                        },
+                        "Parent": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ClickY": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "13"
+                          }
+                        },
+                        "HTML ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "a_logout"
+                          }
+                        },
+                        "ClickX": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "42"
+                          }
+                        },
+                        "Index": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "outerHTML": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "<a id=\"a_logout\" href=\"/oinp_enu/dynamicform/logoutSuccess\" onclick=\"return psLogout()\">Logout</a>"
+                          }
+                        },
+                        "HTML Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FrameName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML HasFrame": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "false"
+                          }
+                        },
+                        "Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "States": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Type": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FramePath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "FrameDOMXPath": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML InnerText": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Logout"
+                          }
+                        },
+                        "HTML Href": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "https://www.ontarioimmigration.gov.on.ca/oinp_enu/dynamicform/logoutSuccess"
+                          }
+                        },
+                        "HTML Alt": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML SourceIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "0"
+                          }
+                        },
+                        "ItemName": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "27"
+                          }
+                        },
+                        "ID": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "78"
+                          }
+                        },
+                        "HTML Title": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Path": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "1|1|4|1|-1|-1|1|-1|1"
+                          }
+                        },
+                        "HTML Height": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "27"
+                          }
+                        },
+                        "HTML Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML TagIndex": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "11"
+                          }
+                        },
+                        "Role": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "Link"
+                          }
+                        },
+                        "Top": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "243"
+                          }
+                        },
+                        "DefaultAction": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "ItemValue": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML ClassId": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Width": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "78"
+                          }
+                        },
+                        "Value": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML Name": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "Class": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": ""
+                          }
+                        },
+                        "HTML FrameSrc": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "https://www.ontarioimmigration.gov.on.ca/oinp_index/dynamicform/pnp/psintake?lang=en"
+                          }
+                        },
+                        "IsVisible": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "true"
+                          }
+                        },
+                        "CSS Selector": {
+                          "enabled": false,
+                          "value": {
+                            "type": "STRING",
+                            "string": "a#a_logout"
+                          }
+                        }
+                      },
+                      "isElevated": false,
+                      "capture": {
+                        "thumbnailMetadataPath": "ca47d3ca-25d2-4023-a0a9-8f84e540916f.png",
+                        "screenshotMetadataPath": "673286a6-7fb5-4c4b-b630-5675179d7558.png",
+                        "screenshotRectangle": {
+                          "x": 1354,
+                          "y": 243,
+                          "width": 78,
+                          "height": 27
+                        },
+                        "thumbnailRectangle": {
+                          "x": 0,
+                          "y": 0,
+                          "width": 78,
+                          "height": 27
+                        },
+                        "securelyRecorded": false
+                      }
+                    },
+                    "uiObjectWindow": {
+                      "type": "WINDOW",
+                      "expression": "$Window1$"
+                    }
+                  }
+                },
+                {
+                  "name": "linkAction",
+                  "value": {
+                    "type": "STRING",
+                    "string": "CLICK"
+                  }
+                },
+                {
+                  "name": "runInBackground",
+                  "value": {
+                    "type": "BOOLEAN",
+                    "boolean": false
+                  }
+                },
+                {
+                  "name": "advancedWait",
+                  "value": {
+                    "type": "STRING",
+                    "string": "BASIC"
+                  }
+                },
+                {
+                  "name": "wait",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "15"
+                  }
+                }
+              ]
+            }
+          ],
+          "branches": [],
+          "disabled": false,
+          "attributes": [
+            {
+              "attributes": [
+                {
+                  "name": "window",
+                  "value": {
+                    "type": "WINDOW",
+                    "expression": "$Browser1$"
+                  }
+                },
+                {
+                  "name": "waitTimeout",
+                  "value": {
+                    "type": "NUMBER",
+                    "number": "5"
+                  }
+                }
+              ],
+              "name": "condition",
+              "value": {
+                "type": "CONDITIONAL",
+                "conditionalName": "windowExists",
+                "packageName": "Window"
+              }
+            }
+          ]
+        }
+      ],
+      "disabled": false,
+      "attributes": []
+    }
+  ],
+  "variables": [
+    {
+      "type": "NUMBER",
+      "subtype": "UNDEFINED",
+      "readOnly": false,
+      "input": false,
+      "output": false,
+      "name": "SampleNumber"
+    },
+    {
+      "type": "STRING",
+      "subtype": "UNDEFINED",
+      "readOnly": false,
+      "input": false,
+      "output": false,
+      "name": "SampleString"
+    },
+    {
+      "name": "Browser1",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "Ontario Immigrant Nomination Program",
+          "path": "",
+          "class": "Chrome_WidgetWin_",
+          "handle": "0",
+          "isChild": false,
+          "presetType": "NONE",
+          "windowType": "BROWSER_EDGE",
+          "browserTabUrl": "https://www.ontarioimmigration.gov.on.ca/oinp_index/dynamicform/pnp/psintake?lang=en",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        }
+      }
+    },
+    {
+      "name": "Window1",
+      "description": "",
+      "type": "WINDOW",
+      "readOnly": true,
+      "input": false,
+      "output": false,
+      "defaultValue": {
+        "type": "WINDOW",
+        "window": {
+          "name": "Ontario Immigrant Nomination Program - Personal - Microsoft​ Edge",
+          "path": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+          "class": "Chrome_WidgetWin_1",
+          "handle": "1247416",
+          "isChild": false,
+          "location": {
+            "top": -8,
+            "left": -8
+          },
+          "size": {
+            "height": 1048,
+            "width": 1936
+          },
+          "presetType": "NONE",
+          "windowType": "NATIVE",
+          "browserTabUrl": "",
+          "browserTabOpenNewWindow": false,
+          "nameCaseInsensitive": false,
+          "virtualType": "VIRTUAL_TYPE_NONE",
+          "virtualPath": ""
+        },
+        "expression": ""
+      }
+    }
+  ],
+  "packages": [
+    {
+      "name": "If",
+      "version": "3.8.0-20241115-115929",
+      "settingsAttributes": []
+    },
+    {
+      "name": "MessageBox",
+      "version": "3.8.1",
+      "settingsAttributes": []
+    },
+    {
+      "name": "Recorder",
+      "version": "5.0.6-20250916-192206",
+      "settingsAttributes": []
+    },
+    {
+      "name": "Step",
+      "version": "2.7.0",
+      "settingsAttributes": []
+    },
+    {
+      "name": "Window",
+      "version": "5.14.1",
+      "settingsAttributes": []
+    }
+  ],
+  "properties": {
+    "botCodeVersion": "7",
+    "improvedNumberSupport": true,
+    "timeout": "0s",
+    "automationPriority": "PRIORITY_MEDIUM",
+    "runInChildWindow": false,
+    "runInChildWindowMode": "DESKTOP"
+  },
+  "workItemTemplateName": null
+}
